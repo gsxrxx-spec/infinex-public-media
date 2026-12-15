@@ -105,8 +105,12 @@ jobs:
         run: python tests/test_infinex_gate_fit.py
       - name: Validar montajes y originales antes/despues sin publicar
         run: python tests/test_infinex_before_after.py
-      - name: Verificar seis fotos nuevas de calidad para informativos
+      - name: Verificar uso unico y seleccion de fotos licenciadas
         run: python tests/test_infinex_premium_stock.py
+      - name: Verificar origen y aviso de IA sin publicar
+        run: python tests/test_infinex_ai_carousel.py
+      - name: Verificar revision visual definitiva por hash
+        run: python tests/test_infinex_product_visual_v2.py
       - name: Publicador de carrusel informativo (solo lunes/viernes)
         run: python scripts/infinex_daily.py "$MODE"
       - name: Publicador antes y despues (solo martes/jueves/domingo)

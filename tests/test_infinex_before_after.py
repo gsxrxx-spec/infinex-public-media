@@ -30,9 +30,22 @@ m=worker.manifest()
 assert m["physical_installation_fit"]["final_render_visual_review"]["status"]=="PASS"
 with Image.open(base/m["source_image"]) as im:
     assert validate_fit(m["physical_installation_fit"],im.size,True)
-assert worker.sources_available(m).get("schema")==1
-worker.main()
-print("INFINEX_NEW_GATE_REPLACEMENT_VERIFIED_AND_APPROVED_FOR_TODAY")
+registry=worker.read_json(base/worker.REGISTRY)
+if m["scene_key"] in registry["used_sources"]:
+    # Previously published/reserved scenes must be permanently rejected.
+    assert worker.LEDGER.is_file()
+    assert worker.read_json(worker.LEDGER).get("scene_key")==m["scene_key"]
+    try:
+        worker.sources_available(m)
+        raise AssertionError("HISTORICAL_SCENE_REUSE_ACCEPTED")
+    except RuntimeError as e:
+        assert "SCENE_USED_OR_RESERVED" in str(e)
+    print("INFINEX_HISTORICAL_GATE_REUSE_BLOCKED")
+else:
+    assert not worker.LEDGER.exists(), "Published scene missing from registry"
+    assert worker.sources_available(m).get("schema")==1
+    worker.main()
+    print("INFINEX_NEW_GATE_REPLACEMENT_VERIFIED_AND_APPROVED")
 
 worker.DAY=date(2026,11,26);worker.DATE="2026-11-26"
 worker.LEDGER=base/"records/2026-11-26_09_before_after.json"

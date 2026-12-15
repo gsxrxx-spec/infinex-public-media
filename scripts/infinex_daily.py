@@ -214,6 +214,9 @@ def prepare_editorial_plan(previous_topic=None,skip_topics=()):
     EDITORIAL_TITLES=None
     raise RuntimeError("EDITORIAL_REPLENISH_LICENSED_PHOTOS_BEFORE_PUBLISHING")
 
+def _generated_sources(chosen):
+    return bool(chosen) and all(photo.get("origin_type")=="ai_generated" for _,photo in chosen)
+
 def caption_for(chosen):
     # Cada carrusel vende un servicio concreto y termina con una acción.
     copy={
@@ -251,7 +254,8 @@ def caption_for(chosen):
     theme=topic_for_slot()
     return ("INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\n"
             +copy[theme]
-            +"\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX."
+              +("\n\n📷 Imágenes generadas con IA · propuestas ilustrativas. No son obras ejecutadas por INFINEX."
+                 if _generated_sources(chosen) else "\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX.")
             +"\n\n📅 "+DATE.strftime("%d/%m/%Y")+" · "+SLOT_TIME)
 
 def render_slide(photo_image,category,number,out):
@@ -359,8 +363,22 @@ def review_before_publish(chosen,manifest,caption):
     if manifest.get("titles")!=list(EDITORIAL_TITLES or headings_for(topic_for_slot(),edition)):
         raise RuntimeError("EDITORIAL_TITLES_DO_NOT_MATCH_RENDERED_SLIDES")
     ensure_unique(BASE,manifest,exclude=MEDIA_DIR/"sources.json")
+    generated=_generated_sources(chosen)
+    if any(photo.get("origin_type")=="ai_generated" for _,photo in chosen) and not generated:
+        raise RuntimeError("CONTENT_MIXED_AI_AND_STOCK_SOURCES")
+    if generated:
+        if manifest.get("ai_generated") is not True or manifest.get("license")!="ORIGINAL_AI_ILLUSTRATIVE":
+            raise RuntimeError("CONTENT_AI_DISCLOSURE_REQUIRED")
+        for _,photo in chosen:
+            original=photo.get("original_sha256","")
+            if (len(original)!=64 or any(c not in "0123456789abcdef" for c in original)
+                    or photo.get("id")!="ai:"+original or not photo.get("origin")):
+                raise RuntimeError("CONTENT_AI_ORIGIN_INVALID")
+        if "Imágenes generadas con IA" not in caption:
+            raise RuntimeError("CONTENT_AI_CAPTION_DISCLOSURE_MISSING")
+    elif manifest.get("license")!="https://www.pexels.com/license/" or manifest.get("ai_generated") is True:
+        raise RuntimeError("CONTENT_STOCK_LICENSE_INVALID")
     if (len(manifest.get("images",[]))!=3 or len(manifest.get("sources",[]))!=3 or
-        manifest.get("license")!="https://www.pexels.com/license/" or
         manifest.get("not_actual_infinex_works") is not True):
         raise RuntimeError("CONTENT_LICENSE_OR_MANIFEST_INVALID")
     if (caption!=caption_for(chosen) or
@@ -379,10 +397,10 @@ def review_before_publish(chosen,manifest,caption):
         with Image.open(f) as img:
             if img.format!="JPEG" or img.size!=(1080,1350):
                 raise RuntimeError("CONTENT_IMAGE_DIMENSIONS_INVALID")
-        if not str(photo["page"]).startswith("https://www.pexels.com/photo/"):
+        if not generated and not str(photo.get("page","")).startswith("https://www.pexels.com/photo/"):
             raise RuntimeError("CONTENT_IMAGE_SOURCE_INVALID")
     log("CONTENT_REVIEW_PASSED","date",DAY_KEY,"slot",SLOT,
-        "images",3,"logo","original","stock","illustrative")
+        "images",3,"logo","original","AI" if generated else "stock","illustrative")
 
 def token():
     t=os.getenv("INFINEX_IG_TOKEN","").strip()
@@ -598,7 +616,7 @@ def dry_run():
         chosen,manifest,caption=regenerate_until_approved(previous_instagram_topic())
     log("DRY_RUN_OK","date",DAY_KEY,"slot",SLOT,"images",len(manifest["images"]))
     log("SAFETY","NO_POST","NO_COMMIT","TOKEN_NOT_PRINTED")
-    for source in manifest["sources"]:log("LICENSED_SOURCE",source["page"])
+    for source in manifest["sources"]:log("VERIFIED_SOURCE",source.get("page",source.get("id")))
 
 def publish():
     # Definitive policy: twelve carousels and two Reels, two slots every day.
@@ -692,7 +710,7 @@ def publish():
            "images":manifest["images"],"media_id":None,"children":[],"creation_id":None,
            "publish_attempt_started":False,
            "attempt_count":(previous or {}).get("attempt_count",0)+1,
-           "source":"Pexels; illustrative photos, not INFINEX jobs"}
+           "source":("Original AI illustrative images, not INFINEX jobs" if _generated_sources(chosen) else "Pexels; illustrative photos, not INFINEX jobs")}
     atomic_record(state)
     commit([str(RECORD_FILE.relative_to(BASE)),str(MEDIA_DIR.relative_to(BASE)),REGISTRY],
            "INFINEX reserve unique photos and headlines "+DAY_KEY+" "+SLOT)
@@ -833,6 +851,8 @@ def recover():
                     attempted_reviews+=1
                     if not run_recovery_task("verify",day,slot) and day==now.date():
                         errors_today.append(slot+"_uncertain")
+                continue
+            if now.date()>=VISUAL_POLICY_FROM and day<now.date() and not state:
                 continue
             if attempted_publications<max_publications:
                 attempted_publications+=1
