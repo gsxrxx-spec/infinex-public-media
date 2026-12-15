@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "puertas",
+  "type": "CAROUSEL_ALBUM",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "CORREDERAS CON PERSONALIDAD",
+    "UN ACCESO PEATONAL A TU MEDIDA",
+    "PORTONES QUE ENCAJAN CONTIGO"
+  ],
+  "sources": [
+    {
+      "id": "ai:f97088bbae967b2d0d70273ca9542c58a1a8543de11669d490614b755e1cbf8f",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "f97088bbae967b2d0d70273ca9542c58a1a8543de11669d490614b755e1cbf8f",
+      "transport_sha256": "de0066174c1f8ccfce92aab955cf0900afc2d3d3b7aa80366bd6088e7a968897",
+      "origin": "Original ChatGPT generated image 2026-12-16; illustrative concept, no third party brand or actual INFINEX work"
+    },
+    {
+      "id": "ai:dbb8837b7a020424935b861814ba8c5d1df02dcabe4e9c293f96abee6f424c1f",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "dbb8837b7a020424935b861814ba8c5d1df02dcabe4e9c293f96abee6f424c1f",
+      "transport_sha256": "9f966507017c80502599631e1d5bdca57f8de1b6c9f99e7668193110753041b4",
+      "origin": "Original ChatGPT generated image 2026-12-16; illustrative concept, no third party brand or actual INFINEX work"
+    },
+    {
+      "id": "ai:973319aa755af4a82c5a07eb5c2b2a443104d8402681624fe32133b66cd6838e",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "973319aa755af4a82c5a07eb5c2b2a443104d8402681624fe32133b66cd6838e",
+      "transport_sha256": "875e81c4e38d71456e18beb44a81da72dbb9e017d754987897fd1cb94a8e0ddd",
+      "origin": "Original ChatGPT generated image 2026-12-16; illustrative concept, no third party brand or actual INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-17/09/01.jpg",
+      "sha256": "aea90a685ca6c4b9fbc3dd34c128127ca2909d222eeb209b78a58b4a83a383fe"
+    },
+    {
+      "path": "assets/daily/2026-12-17/09/02.jpg",
+      "sha256": "ade591302edf5443ee5bfcada8e159a9b39724f7efc1c6af70a3684af9445a21"
+    },
+    {
+      "path": "assets/daily/2026-12-17/09/03.jpg",
+      "sha256": "2470bbaec581d7ef4d03bd0bb081c1ccd19af3510211171060fe9d00f36bec54"
+    }
+  ],
+  "fallback_from": "before_after",
+  "fallback_approved": true,
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "aea90a685ca6c4b9fbc3dd34c128127ca2909d222eeb209b78a58b4a83a383fe",
+      "ade591302edf5443ee5bfcada8e159a9b39724f7efc1c6af70a3684af9445a21",
+      "2470bbaec581d7ef4d03bd0bb081c1ccd19af3510211171060fe9d00f36bec54"
+    ],
+    "topic": "puertas",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspección real de tres imágenes fuente y tres composiciones finales: puertas encajadas en cerramientos continuos, sin huecos para rodearlas, escala, apoyos y perspectiva creíbles; tres diseños originales distintos con texto, logo y aviso IA legibles.",
+    "slides": [
+      {
+        "sha256": "aea90a685ca6c4b9fbc3dd34c128127ca2909d222eeb209b78a58b4a83a383fe",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Portón corredero de lamas horizontales, marco metálico negro, vano cubierto entre pilares y valla lateral continua; guía visible a nivel del pavimento, perspectiva y sombras coherentes."
+      },
+      {
+        "sha256": "ade591302edf5443ee5bfcada8e159a9b39724f7efc1c6af70a3684af9445a21",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Puerta peatonal de barrotes verticales con marco completo, cerradura, bisagras y dos pilares de piedra; vallas ancladas y continuas a ambos lados; hoja encajada y umbral visible."
+      },
+      {
+        "sha256": "2470bbaec581d7ef4d03bd0bb081c1ccd19af3510211171060fe9d00f36bec54",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Portón metálico de dos hojas con unión central, bisagras visibles a pilares laterales y continuidad de muro; suficiente proximidad al suelo, acabado antracita y perspectiva frontal coherente."
+      }
+    ]
+  }
+}
