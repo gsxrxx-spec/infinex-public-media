@@ -251,6 +251,30 @@
         "DISEÑEMOS TU ESCALERA"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-16_09",
+      "source_ids": [
+        "ai:970b1a8584fe40cbe423e00e97844df240f337d82dad547830c3beb0f8b1d514",
+        "ai:799f6299437607aaea9a9ee8701e55ef443d3612ce20c1a8e2840017dfcbf321",
+        "ai:b4b4af2f06c2d12ad0a8754978c2191951246c93378d27f34f47c5f0fc1c97ed"
+      ],
+      "image_sha256": [
+        "98d8f680a176c6c0de1c30af81431cd858aa5679f88e878bf67e8e15c30608b1",
+        "0aa6dea67289fd9e82f343c4d73812239bb67f9a070c98a5aed8434abb06dc75",
+        "21970fe10b5045010df467190fa38f68c7a69c88d5ed72cd2c661eb1dc225645"
+      ],
+      "hero_dhash": [
+        "3e74646d4dce8eac",
+        "8264a4929b8c84a6",
+        "62321199999ccaab"
+      ],
+      "titles": [
+        "ESCALERAS METÁLICAS A MEDIDA",
+        "PELDAÑOS Y BARANDILLAS EN METAL",
+        "TU ESCALERA, A TU MANERA"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }

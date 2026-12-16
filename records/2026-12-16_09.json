@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\n¿Y si esa escalera aprovechara mejor el espacio y además se convirtiera en uno de los detalles favoritos de tu casa? 🔶\n\nEn INFINEX realizamos escaleras metálicas a medida para adaptarlas a cada hueco, recorrido y estilo. Acabados a tu gusto y soluciones personalizadas, para interior o exterior según tu proyecto.\n\nCuéntanos cómo imaginas tu escalera y pide presupuesto sin compromiso.\n\n#INFINEX #EscalerasMetalicas #EscalerasAMedida #Metalisteria\n\n📷 Imágenes generadas con IA · propuestas ilustrativas. No son obras ejecutadas por INFINEX.\n\n📅 16/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-16/09/01.jpg",
+      "sha256": "98d8f680a176c6c0de1c30af81431cd858aa5679f88e878bf67e8e15c30608b1"
+    },
+    {
+      "path": "assets/daily/2026-12-16/09/02.jpg",
+      "sha256": "0aa6dea67289fd9e82f343c4d73812239bb67f9a070c98a5aed8434abb06dc75"
+    },
+    {
+      "path": "assets/daily/2026-12-16/09/03.jpg",
+      "sha256": "21970fe10b5045010df467190fa38f68c7a69c88d5ed72cd2c661eb1dc225645"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Original AI illustrative images, not INFINEX jobs"
+}
