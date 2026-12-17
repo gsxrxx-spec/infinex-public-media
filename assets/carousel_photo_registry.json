@@ -299,6 +299,30 @@
         "PORTONES QUE ENCAJAN CONTIGO"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-17_MANUAL_REALISM_TRIAL",
+      "source_ids": [
+        "ai:81e04dd0da3c7b045a77ee0ea59764feb24c56554fb6bd4b32d0e1552212eda4",
+        "ai:b7e1cc5292af99b0df9fdfeed27b97c097fa4f859c8b57c173e8c58f69201145",
+        "ai:ba61f7bd37bdae7190c0f75d05b1c5adec3b0e967553b8f7c8b153dbbe67e358"
+      ],
+      "image_sha256": [
+        "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3",
+        "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28",
+        "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d"
+      ],
+      "hero_dhash": [
+        "c999d8c1e4f4c2dd",
+        "0f8fcb9424068e82",
+        "1a1a1a7a4a163a66"
+      ],
+      "titles": [
+        "SOLDADURA CON PRECISIÓN",
+        "CADA UNIÓN CUENTA",
+        "ESTRUCTURAS A TU MEDIDA"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }

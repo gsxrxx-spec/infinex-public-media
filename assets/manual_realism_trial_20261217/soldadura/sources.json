@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-17",
+  "slot": "MANUAL_REALISM_TRIAL",
+  "destination": "infinex_2025",
+  "type": "CAROUSEL_ALBUM",
+  "topic": "soldadura",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "titles": [
+    "SOLDADURA CON PRECISIÓN",
+    "CADA UNIÓN CUENTA",
+    "ESTRUCTURAS A TU MEDIDA"
+  ],
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "approved_for_publish": true,
+  "publication_reason": "Owner requested immediate exceptional new demonstration carousel; no normal schedule change.",
+  "sources": [
+    {
+      "id": "ai:81e04dd0da3c7b045a77ee0ea59764feb24c56554fb6bd4b32d0e1552212eda4",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "81e04dd0da3c7b045a77ee0ea59764feb24c56554fb6bd4b32d0e1552212eda4",
+      "transport_sha256": "f4be80b841d5d3403c63eba0f46900d4d39bd66a0d661fcb904b2822b48dfc6f",
+      "origin": "Original integrated ChatGPT image generation 2026-12-17; illustrative generic workshop/product, not an actual INFINEX installation, source prompt and hash retained internally."
+    },
+    {
+      "id": "ai:b7e1cc5292af99b0df9fdfeed27b97c097fa4f859c8b57c173e8c58f69201145",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "b7e1cc5292af99b0df9fdfeed27b97c097fa4f859c8b57c173e8c58f69201145",
+      "transport_sha256": "81f0653074b5637a439dc2e4f9a995c2adea199870f621badf6412e4220947ab",
+      "origin": "Original integrated ChatGPT image generation 2026-12-17; illustrative generic workshop/product, not an actual INFINEX installation, source prompt and hash retained internally."
+    },
+    {
+      "id": "ai:ba61f7bd37bdae7190c0f75d05b1c5adec3b0e967553b8f7c8b153dbbe67e358",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "ba61f7bd37bdae7190c0f75d05b1c5adec3b0e967553b8f7c8b153dbbe67e358",
+      "transport_sha256": "10f41a1fe9e5cd7624c8df1cd2e9e79c92f4786f4201339a833223a17904bf67",
+      "origin": "Original integrated ChatGPT image generation 2026-12-17; illustrative generic workshop/product, not an actual INFINEX installation, source prompt and hash retained internally."
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/manual_realism_trial_20261217/soldadura/01.jpg",
+      "sha256": "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3"
+    },
+    {
+      "path": "assets/manual_realism_trial_20261217/soldadura/02.jpg",
+      "sha256": "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28"
+    },
+    {
+      "path": "assets/manual_realism_trial_20261217/soldadura/03.jpg",
+      "sha256": "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d"
+    }
+  ],
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3",
+      "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28",
+      "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d"
+    ],
+    "reason": "Inspección de las tres composiciones finales: solo logotipo oficial, titulares, dos líneas útiles y CTA naranja; ningún texto de procedencia en el pie."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3",
+      "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28",
+      "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d"
+    ],
+    "items": [
+      {
+        "sha256": "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Ventana lateral con luz ambiental suave y sombras coherentes; mascarilla de soldadura, guantes, delantal y marco de perfiles amarrado a una mesa marcada por uso; arco pequeño y proporciones naturales."
+      },
+      {
+        "sha256": "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Perfil rectangular con microarañazos, cordón visible y ligero tinte térmico; escuadra y prensa en banco de acero gastado; contraste moderado, luz de taller y unión constructivamente plausible."
+      },
+      {
+        "sha256": "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Bastidor de perfiles cuadrados con cuatro patas, arriostramiento inferior y contactos con suelo coherentes; pintura mate, juntas visibles, banco y hormigón con desgaste cotidiano y luz natural de ventana."
+      }
+    ]
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3",
+      "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28",
+      "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d"
+    ],
+    "topic": "soldadura",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspección visual real de tres fuentes originales y composiciones finales nuevas; producto metálico protagonista, marca legible, entorno cotidiano, texturas naturales y ausencia de artefactos obvios.",
+    "slides": [
+      {
+        "sha256": "ea07149a667fd21671fa9161919ef2d78fc90c85cf1848674635f40d8607c1e3",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Ventana lateral con luz ambiental suave y sombras coherentes; mascarilla de soldadura, guantes, delantal y marco de perfiles amarrado a una mesa marcada por uso; arco pequeño y proporciones naturales."
+      },
+      {
+        "sha256": "d76920548a5a22553b678060f43f68c3838d4901b251d0d67c6ecbdd03376c28",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Perfil rectangular con microarañazos, cordón visible y ligero tinte térmico; escuadra y prensa en banco de acero gastado; contraste moderado, luz de taller y unión constructivamente plausible."
+      },
+      {
+        "sha256": "b68f3e66b8fea22210322bd94a598136e3618f19586c35316e2a019b9ae2651d",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Bastidor de perfiles cuadrados con cuatro patas, arriostramiento inferior y contactos con suelo coherentes; pintura mate, juntas visibles, banco y hormigón con desgaste cotidiano y luz natural de ventana."
+      }
+    ]
+  },
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nLa fabricación metálica empieza por los detalles: uniones, medidas y acabados adaptados a cada proyecto.\n\nEn INFINEX trabajamos el hierro, la soldadura y las estructuras metálicas a medida. ¿Necesitas fabricar, reparar o reforzar una pieza?\n\nCuéntanos qué necesitas y pide presupuesto sin compromiso.\n\n#INFINEX #Soldadura #Hierro #FabricacionMetalica #EstructurasMetalicas"
+}
