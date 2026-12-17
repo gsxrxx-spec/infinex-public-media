@@ -102,4 +102,53 @@ def require_realism_review(manifest, hashes):
             raise RuntimeError("INFINEX_NATURAL_REALISM_ITEM_REJECTED")
         if manifest.get("type")=="REELS" and v.get("temporal_consistency") is not True:
             raise RuntimeError("INFINEX_NATURAL_REALISM_REEL_MOTION_REVIEW_REQUIRED")
+    return require_process_continuity_review(manifest, hashes)
+
+# Owner's requirement for a believable coherent sequence, not a claim that the
+# depicted fabrication actually took place or that metadata proves identity.
+PROCESS_CONTINUITY_FROM = "2026-12-18"
+PROCESS_MODES = ("PROCESO_MISMO_PRODUCTO", "INFORMATIVO_INDEPENDIENTE")
+PROCESS_REVIEW_STATUS = "APPROVED_SAME_PRODUCT_SEQUENCE"
+FINAL_STAGES = ("RESULTADO", "DESPUES", "PRODUCTO_FINAL", "ACABADO_FINAL")
+def require_process_continuity_review(manifest, hashes):
+    if manifest.get("date","") < PROCESS_CONTINUITY_FROM:
+        return True
+    mode=manifest.get("narrative_type")
+    if mode not in PROCESS_MODES:
+        raise RuntimeError("INFINEX_NARRATIVE_TYPE_REQUIRED")
+    if manifest.get("type") == "BEFORE_AFTER" and mode != "PROCESO_MISMO_PRODUCTO":
+        raise RuntimeError("INFINEX_BEFORE_AFTER_REQUIRES_SAME_PRODUCT")
+    if mode == "INFORMATIVO_INDEPENDIENTE":
+        return True
+    expected=list(hashes)
+    r=manifest.get("process_continuity_review",{})
+    if (not expected or r.get("status")!=PROCESS_REVIEW_STATUS or
+        r.get("sha256")!=expected or
+        len(str(r.get("product_reference","")).strip())<12 or
+        r.get("final_product_sha256")!=expected[-1]):
+        raise RuntimeError("INFINEX_SAME_PRODUCT_PROCESS_REVIEW_REQUIRED")
+    stages=r.get("stages")
+    video=manifest.get("type")=="REELS"
+    if (not isinstance(stages,list) or len(stages)<2 or
+        (not video and len(stages)!=len(expected)) or
+        (video and len(expected)!=1)):
+        raise RuntimeError("INFINEX_PROCESS_STAGE_SEQUENCE_REQUIRED")
+    prev=-1.0
+    for i,stage in enumerate(stages):
+        if not isinstance(stage,dict):
+            raise RuntimeError("INFINEX_PROCESS_STAGE_INVALID")
+        name=stage.get("stage")
+        h=expected[0] if video else expected[i]
+        if (stage.get("sha256")!=h or
+            not isinstance(name,str) or not name.strip() or
+            stage.get("matches_reference") is not True or
+            len(str(stage.get("reason","")).strip())<35):
+            raise RuntimeError("INFINEX_PROCESS_STAGE_DOES_NOT_MATCH_FINAL_PRODUCT")
+        if video:
+            t=stage.get("time_seconds")
+            if isinstance(t,bool) or not isinstance(t,(int,float)) or not prev<t:
+                raise RuntimeError("INFINEX_PROCESS_REEL_STAGE_TIME_REQUIRED")
+            prev=t
+    if stages[0]["stage"] in FINAL_STAGES or stages[-1]["stage"] not in FINAL_STAGES:
+        raise RuntimeError("INFINEX_PROCESS_STAGE_ORDER_INVALID")
     return True
