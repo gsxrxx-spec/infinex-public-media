@@ -83,6 +83,8 @@ def load_asset():
     logo=BASE/"assets"/"branding"/"logo_infinex_original.jpg"
     if hashlib.sha256(logo.read_bytes()).hexdigest()!=manifest.get("logo_sha256"):
         raise RuntimeError("INFINEX_ORIGINAL_LOGO_MISMATCH")
+    from infinex_editorial_policy import require_no_footer_review
+    require_no_footer_review(manifest,[manifest["video_sha256"]])
     return manifest, video
 
 def token():

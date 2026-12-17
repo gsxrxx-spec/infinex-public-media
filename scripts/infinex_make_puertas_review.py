@@ -63,7 +63,6 @@ for i,src in enumerate(source_ids,1):
     while d.textbbox((0,0),tagline,font=font(size,True))[2]>965:size-=1
     d.text((57,1121),tagline,font=font(size,True),fill=ORANGE)
     d.text((57,1210),"INFINEX   |   IDEAS EN HIERRO",font=font(29,True),fill=WHITE)
-    d.text((57,1282),"Fotografía ilustrativa · Pexels",font=font(21),fill=GRAY)
     path=OUT/f"{i:02d}.jpg"
     page.save(path,"JPEG",quality=92,subsampling=0,optimize=True)
     if path.stat().st_size<65000:raise RuntimeError("OUTPUT_TOO_SMALL")

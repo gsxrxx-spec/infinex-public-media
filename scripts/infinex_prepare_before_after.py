@@ -108,9 +108,9 @@ def slide(scene,mode,plan,out):
     d.rounded_rectangle((41,39,41+logo.width+18,57+logo.height+17),radius=16,fill=(8,11,14))
     canvas.paste(logo,(50,56))
     d=ImageDraw.Draw(canvas)
-    d.rounded_rectangle((757,62,1010,129),radius=15,fill=black)
-    label="ANTES" if mode=="before" else "DESPUÉS"
-    d.text((782,74),label,font=font(41),fill=orange if mode=="after" else (244,244,244))
+    d.rounded_rectangle((690,62,1010,129),radius=15,fill=black)
+    label="ANTES" if mode=="before" else "PROPUESTA"
+    d.text((715,74),label,font=font(38),fill=orange if mode=="after" else (244,244,244))
     # Bottom premium legibility panel: black/white/orange consistent with brand.
     d.rectangle((0,970,W,H),fill=black)
     d.rectangle((62,1002,220,1013),fill=orange)
@@ -124,7 +124,6 @@ def slide(scene,mode,plan,out):
     while d.textbbox((0,0),detail,font=font(s,False))[2]>W-120:s-=1
     d.text((60,1133),detail,font=font(s,False),fill=(212,217,219))
     d.line((61,1208,1020,1208),fill=(67,71,73),width=2)
-    d.text((60,1227),"PROPUESTA DIGITAL · NO ES UNA OBRA REAL",font=font(25,False),fill=orange)
     d.text((60,1296),"INFINEX  ·  IDEAS EN HIERRO, SOLUCIONES REALES",font=font(22),fill=(225,228,228))
     out.parent.mkdir(parents=True,exist_ok=True)
     canvas.save(out,"JPEG",quality=94,subsampling=0,optimize=True)

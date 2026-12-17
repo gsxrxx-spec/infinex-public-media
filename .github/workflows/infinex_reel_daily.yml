@@ -9,6 +9,7 @@ on:
       - 'scripts/infinex_reel_uniqueness.py'
       - 'assets/reels/NEVER_REUSE.json'
       - 'tests/test_infinex_morning_reels.py'
+      - 'tests/test_infinex_no_embedded_footer.py'
       - 'tests/test_infinex_weekly_seven.py'
       - 'assets/reels/**/sources.json'
       - 'ops/reel_clock_ping.json'
@@ -53,6 +54,8 @@ jobs:
         run: python tests/test_infinex_weekly_seven.py
       - name: Validar programacion semanal de Reels
         run: python tests/test_infinex_morning_reels.py
+      - name: Validate new no-footer visual review policy
+        run: python tests/test_infinex_no_embedded_footer.py
       - name: Verificacion editorial sin publicar
         run: python scripts/infinex_reel_morning.py dry_run
       - name: Publicar Reel verificado solo cuando corresponda

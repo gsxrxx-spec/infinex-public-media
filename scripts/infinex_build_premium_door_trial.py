@@ -91,7 +91,6 @@ for i,page in enumerate(PAGES,1):
     d.text((83,1204),page["cta"],font=ctaf,fill=WHITE)
     d.text((978,1196),"›",font=font(48,True),fill=WHITE)
     d.text((58,1296),"INFINEX  ·  IDEAS EN HIERRO. SOLUCIONES REALES.",font=fit_text(d,"INFINEX  ·  IDEAS EN HIERRO. SOLUCIONES REALES.",940,25,True),fill=WHITE)
-    d.text((58,1325),"Imagen ilustrativa · Pexels",font=font(17),fill=MUTED)
     img_path=OUT/f"0{i}.jpg"
     canvas.save(img_path,"JPEG",quality=92,subsampling=0,optimize=True)
     if img_path.stat().st_size<110000:raise RuntimeError("RENDER_IS_TOO_SMALL")

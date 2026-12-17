@@ -302,7 +302,6 @@ def render_slide(photo_image,category,number,out):
         d.text((62,1159+index*36),label,font=font(25),fill=(218,220,221))
     d.line((60,1240,1020,1240),fill=(71,76,79),width=2)
     d.text((60,1252),"INFINEX  ·  IDEAS EN HIERRO",font=font(25,True),fill=ORANGE)
-    d.text((60,1300),"Fotografía ilustrativa · Pexels",font=font(18),fill=GRAY)
     canvas.save(out,"JPEG",quality=92,subsampling=0,optimize=True)
 
 def build():
@@ -520,6 +519,8 @@ def load_approved_fallback(previous_topic=None):
 VISUAL_POLICY_FROM=date(2026,11,27)
 VISUAL_POLICY_VERSION="INFINEX_PRODUCT_VISUAL_V2_20261127"
 def require_product_visual_review(manifest):
+    from infinex_editorial_policy import require_no_footer_review
+    require_no_footer_review(manifest,[x["sha256"] for x in manifest["images"]])
     review=manifest.get("visual_review",{})
     if (review.get("status")!="APPROVED_BY_SYSTEM_VISUAL_REVIEW" or
         review.get("policy_version")!=VISUAL_POLICY_VERSION or

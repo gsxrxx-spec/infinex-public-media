@@ -53,3 +53,20 @@ def assert_not_consecutive(latest_posts: list, planned_topic: str) -> str | None
     if previous == planned_topic:
         raise RuntimeError("INFINEX_CONSECUTIVE_TOPIC_BLOCKED_" + planned_topic.upper())
     return previous
+
+# Norma de diseño vigente desde 18/12/2026; no modifica registros pasados.
+NO_FOOTER_FROM = "2026-12-18"
+def require_no_footer_review(manifest, hashes):
+    """Require actual final-file review, bound to SHA, after owner layout change.
+    Structured review evidence, not automatic OCR or visual proof.
+    Keep caption disclosure and internal provenance independent of this guard.
+    """
+    day=manifest.get("date","")
+    if day < NO_FOOTER_FROM:
+        return True
+    v=manifest.get("footer_review",{})
+    if (v.get("status")!="APPROVED_NO_IMAGE_FOOTER" or
+        v.get("sha256")!=list(hashes) or
+        not str(v.get("reason","")).strip()):
+        raise RuntimeError("INFINEX_NO_FOOTER_FINAL_VISUAL_REVIEW_REQUIRED")
+    return True

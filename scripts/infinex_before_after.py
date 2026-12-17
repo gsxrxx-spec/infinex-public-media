@@ -79,6 +79,8 @@ def manifest():
             validate_fit(fit,source.size,require_final_review=True)
         if fit["final_render_visual_review"].get("render_sha256")!=m["images"][1]["sha256"]:
             raise RuntimeError("INFINEX_GATE_VISUAL_QA_RENDER_HASH_CHANGED")
+    from infinex_editorial_policy import require_no_footer_review
+    require_no_footer_review(m,[x["sha256"] for x in m["images"]])
     return m
 def caption(m):
     subject={
@@ -87,7 +89,7 @@ def caption(m):
         "escaleras":"escalera metálica"
     }.get(m["topic"])
     if not subject:raise RuntimeError("INFINEX_BEFORE_AFTER_UNKNOWN_SERVICE")
-    # Disclaimer must be visible inside both images AND the caption.
+    # Caption identifies simulated proposal; no footer on images from 18/12.
     article="una" if m["topic"] in ("puertas","escaleras") else "un"
     before_line=("1️⃣ ANTES: una puerta antigua de madera, desgastada por el tiempo.\n"
                  if m.get("scene_key")=="pexels:37164155" else
