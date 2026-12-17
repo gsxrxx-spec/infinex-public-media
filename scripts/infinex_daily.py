@@ -255,7 +255,7 @@ def caption_for(chosen):
     return ("INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\n"
             +copy[theme]
               +("\n\n📷 Imágenes generadas con IA · propuestas ilustrativas. No son obras ejecutadas por INFINEX."
-                 if _generated_sources(chosen) else "\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX.")
+                 if _generated_sources(chosen) and DATE<date(2026,12,18) else "" if _generated_sources(chosen) else "\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX.")
             +"\n\n📅 "+DATE.strftime("%d/%m/%Y")+" · "+SLOT_TIME)
 
 def render_slide(photo_image,category,number,out):
@@ -373,15 +373,17 @@ def review_before_publish(chosen,manifest,caption):
             if (len(original)!=64 or any(c not in "0123456789abcdef" for c in original)
                     or photo.get("id")!="ai:"+original or not photo.get("origin")):
                 raise RuntimeError("CONTENT_AI_ORIGIN_INVALID")
-        if "Imágenes generadas con IA" not in caption:
+        if DATE<date(2026,12,18) and "Imágenes generadas con IA" not in caption:
             raise RuntimeError("CONTENT_AI_CAPTION_DISCLOSURE_MISSING")
+        if DATE>=date(2026,12,18) and "Imágenes generadas con IA" in caption:
+            raise RuntimeError("CONTENT_AI_EMBEDDED_ORIGIN_TEXT_FORBIDDEN")
     elif manifest.get("license")!="https://www.pexels.com/license/" or manifest.get("ai_generated") is True:
         raise RuntimeError("CONTENT_STOCK_LICENSE_INVALID")
     if (len(manifest.get("images",[]))!=3 or len(manifest.get("sources",[]))!=3 or
         manifest.get("not_actual_infinex_works") is not True):
         raise RuntimeError("CONTENT_LICENSE_OR_MANIFEST_INVALID")
     if (caption!=caption_for(chosen) or
-        "No son obras ejecutadas por INFINEX." not in caption or
+        ((not generated or DATE<date(2026,12,18)) and "No son obras ejecutadas por INFINEX." not in caption) or
         "#INFINEX" not in caption):
         raise RuntimeError("CONTENT_CAPTION_INVALID")
     if hashlib.sha256(LOGO.read_bytes()).hexdigest()!=LOGO_SHA256:
@@ -728,7 +730,8 @@ def publish():
         parent=api(IG_ID+"/media","POST",{
             "media_type":"CAROUSEL",
             "children":",".join(state["children"]),
-            "caption":expected_caption})
+            "caption":expected_caption,
+            **({"is_ai_generated":"true"} if _generated_sources(chosen) else {})})
         state["creation_id"]=str(parent["id"])
         atomic_record(state)
         if not status_code(state["creation_id"]):raise RuntimeError("META_PARENT_FAILED")
@@ -747,6 +750,8 @@ def publish():
         for i in range(5):
             try:
                 post=verify_post(state["media_id"],expected_caption)
+                if _generated_sources(chosen) and api(state["media_id"]+"?fields=is_ai_generated").get("is_ai_generated") is not True:
+                    raise RuntimeError("CONTENT_NATIVE_AI_DISCLOSURE_NOT_VERIFIED")
                 state["status"]="PUBLISHED_VERIFIED"
                 state["permalink"]=post["permalink"]
                 state["timestamp"]=post.get("timestamp")

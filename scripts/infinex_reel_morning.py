@@ -175,6 +175,8 @@ def main():
     if DAY>=START_DATE and (not isinstance(hook,str) or len(hook.strip())<18):
         raise RuntimeError("INFINEX_REEL_UNIQUE_CAPTION_HOOK_REQUIRED")
     caption=(hook.strip()+"\n\n" if hook else "")+CAPTIONS[asset["topic"]]
+    if DAY>=date(2026,12,18):
+        caption="\n\n".join(part for part in caption.split("\n\n") if not (part.startswith("🎬 Vídeo ilustrativo generado con IA.")))
     if topic_from_caption(caption)!=asset["topic"]:
         raise RuntimeError("INFINEX_REEL_CAPTION_TOPIC_NOT_UNIQUE")
     if MODE=="dry_run":
@@ -207,7 +209,8 @@ def main():
     save(state);commit("INFINEX reserve safe morning reel "+STAMP)
     try:
         creation=api(ACCOUNT_ID+"/media",{
-            "media_type":"REELS","video_url":url,"caption":caption,"share_to_feed":"true"})
+            "media_type":"REELS","video_url":url,"caption":caption,"share_to_feed":"true",
+            **({"is_ai_generated":"true"} if asset.get("illustrative_ai") is True else {})})
         cid=str(creation.get("id",""))
         if not cid.isdigit():raise RuntimeError("INFINEX_REEL_CREATE_NO_ID")
         state["creation_id"]=cid;state["status"]="CONTAINER_CREATED";save(state);commit("INFINEX reel container "+STAMP)
@@ -232,6 +235,8 @@ def main():
         for i in range(8):
             try:
                 post=readback(media_id,caption)
+                if asset.get("illustrative_ai") is True and api(media_id+"?fields=is_ai_generated").get("is_ai_generated") is not True:
+                    raise RuntimeError("INFINEX_REEL_NATIVE_AI_DISCLOSURE_NOT_VERIFIED")
                 state.update({"status":"PUBLISHED_VERIFIED","permalink":post["permalink"],
                               "timestamp":post.get("timestamp")})
                 save(state);commit("INFINEX reel verified "+STAMP)
