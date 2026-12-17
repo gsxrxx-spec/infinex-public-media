@@ -275,6 +275,30 @@
         "TU ESCALERA, A TU MANERA"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-17_09",
+      "source_ids": [
+        "ai:f97088bbae967b2d0d70273ca9542c58a1a8543de11669d490614b755e1cbf8f",
+        "ai:dbb8837b7a020424935b861814ba8c5d1df02dcabe4e9c293f96abee6f424c1f",
+        "ai:973319aa755af4a82c5a07eb5c2b2a443104d8402681624fe32133b66cd6838e"
+      ],
+      "image_sha256": [
+        "aea90a685ca6c4b9fbc3dd34c128127ca2909d222eeb209b78a58b4a83a383fe",
+        "ade591302edf5443ee5bfcada8e159a9b39724f7efc1c6af70a3684af9445a21",
+        "2470bbaec581d7ef4d03bd0bb081c1ccd19af3510211171060fe9d00f36bec54"
+      ],
+      "hero_dhash": [
+        "be9e9e1636febeee",
+        "11141404091c6470",
+        "222262266e6e2abe"
+      ],
+      "titles": [
+        "CORREDERAS CON PERSONALIDAD",
+        "UN ACCESO PEATONAL A TU MEDIDA",
+        "PORTONES QUE ENCAJAN CONTIGO"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
