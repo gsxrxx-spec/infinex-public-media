@@ -69,4 +69,37 @@ def require_no_footer_review(manifest, hashes):
         v.get("sha256")!=list(hashes) or
         not str(v.get("reason","")).strip()):
         raise RuntimeError("INFINEX_NO_FOOTER_FINAL_VISUAL_REVIEW_REQUIRED")
+    return require_realism_review(manifest, hashes)
+
+# Owner's prospective editorial rule: visual inspection evidence, never automatic
+# inference of photorealism or a claim that a real project has been executed.
+REALISM_FROM = "2026-12-18"
+REALISM_APPROVAL = "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM"
+REALISM_FIELDS = (
+    "natural_light_and_color",
+    "realistic_materials_and_textures",
+    "plausible_geometry_and_scale",
+    "no_obvious_synthetic_artifacts",
+    "natural_real_world_context",
+)
+def require_realism_review(manifest, hashes):
+    day=manifest.get("date","")
+    if day < REALISM_FROM:
+        return True
+    expected=list(hashes)
+    r=manifest.get("realism_review",{})
+    if (not expected or r.get("status")!=REALISM_APPROVAL or
+        r.get("sha256")!=expected):
+        raise RuntimeError("INFINEX_NATURAL_REALISM_REVIEW_REQUIRED")
+    items=r.get("items")
+    if not isinstance(items,list) or len(items)!=len(expected):
+        raise RuntimeError("INFINEX_NATURAL_REALISM_EACH_FINAL_ITEM_REQUIRED")
+    for h,v in zip(expected,items):
+        if (not isinstance(v,dict) or v.get("sha256")!=h or
+            v.get("decision")!="APPROVED" or
+            any(v.get(k) is not True for k in REALISM_FIELDS) or
+            len(str(v.get("reason","")).strip())<35):
+            raise RuntimeError("INFINEX_NATURAL_REALISM_ITEM_REJECTED")
+        if manifest.get("type")=="REELS" and v.get("temporal_consistency") is not True:
+            raise RuntimeError("INFINEX_NATURAL_REALISM_REEL_MOTION_REVIEW_REQUIRED")
     return True
