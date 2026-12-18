@@ -12,6 +12,8 @@ import json
 TZ=ZoneInfo("Europe/Madrid")
 START_DATE=date(2026,11,21)
 CHANGE_DATE=date(2026,11,22)
+# Owner 18 December: from tomorrow only one carousel every day.
+CAROUSEL_ONLY_FROM=date(2026,12,19)
 # 0 lunes ... 6 domingo
 WEEKLY_PLAN={
   0:(("09","informative"),),
@@ -43,6 +45,8 @@ def approved_fallback(day:date):
             raise RuntimeError("INFINEX_FALLBACK_OTHER_FORMAT_RECORD_REQUIRES_RECONCILIATION")
     return m
 def scheduled_posts(day:date)->tuple[tuple[str,str],...]:
+    if day>=CAROUSEL_ONLY_FROM:
+        return (("09","informative"),)
     if day>=CHANGE_DATE:
         if approved_fallback(day):return (("09","informative"),)
         return WEEKLY_PLAN[day.weekday()]

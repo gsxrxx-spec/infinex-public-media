@@ -4,6 +4,7 @@ from datetime import datetime,timedelta
 from pathlib import Path
 import sys,json
 strict="--strict" in sys.argv
+include_today="--include-today" in sys.argv
 # Legacy worker imports inspect CLI mode. No publishing calls are made here.
 sys.argv=[sys.argv[0],"dry_run"]
 import infinex_daily as daily
@@ -52,8 +53,9 @@ def audit(start,days=7):
             results.append((key,locals().get("kind","unknown"),"MISSING_OR_INVALID:"+str(exc)[:150]))
     return results
 if __name__=="__main__":
-    start=datetime.now(TZ).date()
+    start=datetime.now(TZ).date()+(timedelta(days=0) if include_today else timedelta(days=1))
     results=audit(start)
+    print("INFINEX_RESERVE_HORIZON",start.isoformat(),(start+timedelta(days=6)).isoformat())
     for result in results:print("INFINEX_INVENTORY",*result)
     ready=sum(r[2]=="READY_LOCAL_QA_AND_HASH" for r in results)
     print("INFINEX_EDITORIAL_COVERAGE",str(ready)+"/"+str(len(results)))

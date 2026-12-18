@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-25",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "puertas",
+  "type": "CAROUSEL_ALBUM",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "ENTRADAS CON ACABADO CUIDADO",
+    "PORTONES CORREDEROS A TU MANERA",
+    "HIERRO CON PERSONALIDAD"
+  ],
+  "sources": [
+    {
+      "id": "ai:5661df08df733c67a0affcb4a0b64f2c2e64a83d7e317f44c3c3b38ef9176b2c",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "5661df08df733c67a0affcb4a0b64f2c2e64a83d7e317f44c3c3b38ef9176b2c",
+      "transport_sha256": "ea8f90a00d34b820a9c41fdc9325bb6177bfd3681056cc3a311861d7bd02e873",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    },
+    {
+      "id": "ai:dab89b10513ecc0c4fe2d944e3132e8bc269d985eb612318a917eb1c5c143b13",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "dab89b10513ecc0c4fe2d944e3132e8bc269d985eb612318a917eb1c5c143b13",
+      "transport_sha256": "5a4ef28ddf45e9bda2a53134a0dc2c59e684b9a3a7643ffa1a5507f01e96de1e",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    },
+    {
+      "id": "ai:0d5d4625181795214c47a91b39c73a8a2f57ab0d1864a2f747e6324dcb14cadf",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "0d5d4625181795214c47a91b39c73a8a2f57ab0d1864a2f747e6324dcb14cadf",
+      "transport_sha256": "8d5b3c2ac24417789c0efc38fb4936790ec96812c2ddef60d7e6234b52cde534",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-25/09/01.jpg",
+      "sha256": "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f"
+    },
+    {
+      "path": "assets/daily/2026-12-25/09/02.jpg",
+      "sha256": "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059"
+    },
+    {
+      "path": "assets/daily/2026-12-25/09/03.jpg",
+      "sha256": "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "commercial_copy": "La entrada de una vivienda tiene muchas posibilidades. Una puerta de chapa, un portón corredero o un diseño batiente pueden adaptarse al ancho del acceso y al estilo de la fachada. En INFINEX trabajamos puertas metálicas de hierro, chapa y aluminio a medida. Escríbenos y pide presupuesto sin compromiso.\n\n#INFINEX #PuertasMetalicas #PuertasAMedida #Metalisteria",
+  "caption_review": {
+    "status": "APPROVED_COMMERCIAL_COPY",
+    "sha256": "9e2f217d4c42be46a7b4780bf83597c5c80df1ea34c269ba1510f30ec92866f0",
+    "reason": "Copy específico para los tres ejemplos independientes, oferta de servicio a medida y CTA, sin atribuir instalaciones reales a la empresa."
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f",
+      "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059",
+      "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348"
+    ],
+    "topic": "puertas",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspección real de tres imágenes fuente y tres composiciones finales: producto metálico protagonista, geometría, contexto y materiales coherentes, títulos diferenciados, datos y logotipo legibles.",
+    "slides": [
+      {
+        "sha256": "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Puerta peatonal de metal con marco integrado al hueco de la fachada, manilla, umbral y apoyo lateral continuo, textura y luz natural."
+      },
+      {
+        "sha256": "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Portón corredero de acero que cubre todo el acceso entre pilares, guía en pavimento, panel de chapa calada y cierre perimetral continuo."
+      },
+      {
+        "sha256": "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Portón batiente nuevo de dos hojas en acabado antracita liso, barrotes y chapa encajados entre pilares, bisagras, cierre central, umbral y continuidad lateral del perímetro."
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f",
+      "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059",
+      "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348"
+    ],
+    "reason": "Inspección final: sin pie de procedencia incrustado, logo y CTA legibles; declaración nativa de IA en Instagram."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f",
+      "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059",
+      "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348"
+    ],
+    "items": [
+      {
+        "sha256": "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Puerta peatonal de metal con marco integrado al hueco de la fachada, manilla, umbral y apoyo lateral continuo, textura y luz natural."
+      },
+      {
+        "sha256": "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Portón corredero de acero que cubre todo el acceso entre pilares, guía en pavimento, panel de chapa calada y cierre perimetral continuo."
+      },
+      {
+        "sha256": "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Portón batiente nuevo de dos hojas en acabado antracita liso, barrotes y chapa encajados entre pilares, bisagras, cierre central, umbral y continuidad lateral del perímetro."
+      }
+    ]
+  }
+}

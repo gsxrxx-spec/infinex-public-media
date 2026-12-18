@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-21",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "soldadura",
+  "type": "CAROUSEL_ALBUM",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "UNIONES PENSADAS AL DETALLE",
+    "REVISA CADA ENCUENTRO",
+    "LA ESCUADRA MARCA LA DIFERENCIA"
+  ],
+  "sources": [
+    {
+      "id": "ai:a748c1da06787eda16bcb7a36ce70debc7d07c4c45f9bbe6fddc0007753b5b49",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "a748c1da06787eda16bcb7a36ce70debc7d07c4c45f9bbe6fddc0007753b5b49",
+      "transport_sha256": "4c5611e6ebe9d80559931113eceba20dbff959901b1174cc0ceff3340f1f934d",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    },
+    {
+      "id": "ai:77e1b9089887921aab0d2219df8b821f3caa43dff295ea6c96a0027af9273a74",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "77e1b9089887921aab0d2219df8b821f3caa43dff295ea6c96a0027af9273a74",
+      "transport_sha256": "ff8647cf378bff3519130c50c7b8e6a67603e980a74e4e9d415b1da71eecd3cb",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    },
+    {
+      "id": "ai:74ff3750a1df43705c4074e5660ad1d62b195c2388457f3022fa35eb5ab16ec9",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "74ff3750a1df43705c4074e5660ad1d62b195c2388457f3022fa35eb5ab16ec9",
+      "transport_sha256": "b58a76fdaf52e1ed7f69e7beda052bf686b4c438a9e6d2db8ccc8f6c15dc1be9",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-21/09/01.jpg",
+      "sha256": "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f"
+    },
+    {
+      "path": "assets/daily/2026-12-21/09/02.jpg",
+      "sha256": "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2"
+    },
+    {
+      "path": "assets/daily/2026-12-21/09/03.jpg",
+      "sha256": "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "commercial_copy": "La precisión se nota en cada unión. En INFINEX trabajamos la soldadura de componentes metálicos para fabricar, reforzar o adaptar estructuras de hierro a medida. Estos tres ejemplos muestran tareas independientes de taller: preparación de un bastidor, revisión de un conjunto y control de escuadra. Cuéntanos tu proyecto y pide presupuesto sin compromiso.\n\n#INFINEX #Soldadura #Hierro #FabricacionMetalica",
+  "caption_review": {
+    "status": "APPROVED_COMMERCIAL_COPY",
+    "sha256": "89c375edb479cba3e8b43991b2a76d9ead0b52ba52cbc617d145fb362690d339",
+    "reason": "Copy específico para los tres ejemplos independientes, oferta de servicio a medida y CTA, sin atribuir instalaciones reales a la empresa."
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f",
+      "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2",
+      "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd"
+    ],
+    "topic": "soldadura",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspección real de tres imágenes fuente y tres composiciones finales: producto metálico protagonista, geometría, contexto y materiales coherentes, títulos diferenciados, datos y logotipo legibles.",
+    "slides": [
+      {
+        "sha256": "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Operario con pantalla y guantes soldando un bastidor de cancela de tubo de acero, sujeto con sargentos sobre mesa de trabajo; arco luminoso local y pieza metálica claramente identificable."
+      },
+      {
+        "sha256": "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Panel de barandilla de acero sobre un soporte de taller, operario con protección revisando una unión del marco, perfiles y barrotes uniformes."
+      },
+      {
+        "sha256": "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Operario con gafas y guantes controlando con escuadra una unión de perfiles de acero que forma un soporte triangular sobre mesa de taller; herramienta y pieza coherentes."
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f",
+      "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2",
+      "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd"
+    ],
+    "reason": "Inspección final: sin pie de procedencia incrustado, logo y CTA legibles; declaración nativa de IA en Instagram."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f",
+      "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2",
+      "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd"
+    ],
+    "items": [
+      {
+        "sha256": "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Operario con pantalla y guantes soldando un bastidor de cancela de tubo de acero, sujeto con sargentos sobre mesa de trabajo; arco luminoso local y pieza metálica claramente identificable."
+      },
+      {
+        "sha256": "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Panel de barandilla de acero sobre un soporte de taller, operario con protección revisando una unión del marco, perfiles y barrotes uniformes."
+      },
+      {
+        "sha256": "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Operario con gafas y guantes controlando con escuadra una unión de perfiles de acero que forma un soporte triangular sobre mesa de taller; herramienta y pieza coherentes."
+      }
+    ]
+  }
+}

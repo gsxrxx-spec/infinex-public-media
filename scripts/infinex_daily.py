@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from infinex_editorial_policy import TOPICS, assert_not_consecutive, topic_from_caption
 from infinex_autorepair import alternate_topics, unique_headlines
-from infinex_weekly_plan import START_DATE,CHANGE_DATE,is_scheduled,due,review_due,publish_hour_minute,approved_fallback
+from infinex_weekly_plan import START_DATE,CHANGE_DATE,CAROUSEL_ONLY_FROM,is_scheduled,due,review_due,publish_hour_minute,approved_fallback
 from infinex_carousel_quality import (REGISTRY,headings_for,validate_headings,
     used_photos,ensure_unique,reserve,confirmed_reserved,
     file_image_signature,hamming)
@@ -252,6 +252,21 @@ def caption_for(chosen):
             "#INFINEX #Soldadura #Hierro #FabricacionMetalica"),
     }
     theme=topic_for_slot()
+    # Optional visually reviewed, day-specific commercial copy. Preserve historic captions.
+    p=MEDIA_DIR/"sources.json"
+    if DATE>=CAROUSEL_ONLY_FROM and p.is_file():
+        m=json.loads(p.read_text(encoding="utf-8"))
+        if "commercial_copy" in m:
+            custom=m["commercial_copy"]
+            evidence=m.get("caption_review",{})
+            if (not isinstance(custom,str) or not 100<=len(custom)<=1400 or
+                topic_from_caption(custom)!=theme or "#INFINEX" not in custom or
+                "presupuesto" not in custom.casefold() or
+                evidence.get("status")!="APPROVED_COMMERCIAL_COPY" or
+                evidence.get("sha256")!=hashlib.sha256(custom.encode("utf-8")).hexdigest() or
+                not str(evidence.get("reason","")).strip()):
+                raise RuntimeError("INFINEX_CUSTOM_CAPTION_REVIEW_INVALID")
+            copy[theme]=custom
     return ("INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\n"
             +copy[theme]
               +("\n\n📷 Imágenes generadas con IA · propuestas ilustrativas. No son obras ejecutadas por INFINEX."
@@ -634,7 +649,7 @@ def publish():
         return
     preflight()
     fallback=approved_fallback(DATE)
-    if fallback:
+    if fallback or DATE>=CAROUSEL_ONLY_FROM:
         # The entire local date is exclusive across all formats, not just caption.
         recent=api(IG_ID+"/media?fields=id,caption,media_type,permalink,timestamp&limit=100").get("data")
         if not isinstance(recent,list):raise RuntimeError("INFINEX_FALLBACK_META_READ_UNAVAILABLE")
@@ -646,6 +661,10 @@ def publish():
                 stamp=stamp[:-2]+":"+stamp[-2:]
             if datetime.fromisoformat(stamp.replace("Z","+00:00")).astimezone(TZ).date()==DATE:
                 if not RECORD_FILE.exists():raise RuntimeError("INFINEX_FALLBACK_DATE_ALREADY_HAS_MEDIA_RECONCILE")
+    if DATE>=CAROUSEL_ONLY_FROM:
+        for suffix in ("_09_before_after.json","_09_reel.json"):
+            if (BASE/"records"/(DAY_KEY+suffix)).exists():
+                raise RuntimeError("INFINEX_OTHER_FORMAT_RECORD_REQUIRES_RECONCILIATION")
     # Do not require new stock to verify/reconcile an already-published slot.
     previous=(json.loads(RECORD_FILE.read_text(encoding="utf-8"))
               if RECORD_FILE.exists() else None)

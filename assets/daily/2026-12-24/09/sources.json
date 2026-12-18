@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-24",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "soldadura",
+  "type": "CAROUSEL_ALBUM",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "PÉRGOLAS DE METAL A MEDIDA",
+    "CUBIERTAS PARA TU TERRAZA",
+    "MARQUESINAS QUE SE INTEGRAN"
+  ],
+  "sources": [
+    {
+      "id": "ai:aa5ff99c50e5969160423bb29d94595d4cb034dd6843d9e3e13476b3bb1d65f2",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "aa5ff99c50e5969160423bb29d94595d4cb034dd6843d9e3e13476b3bb1d65f2",
+      "transport_sha256": "0d180720d3ad6368bfc49cbb882e69438a6e2b89524eba0b434c1c695c737a50",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    },
+    {
+      "id": "ai:beb587c4cdb57fd4f6c49d78380af7bc77d1fa408018818dd2c96b97e18cba1e",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "beb587c4cdb57fd4f6c49d78380af7bc77d1fa408018818dd2c96b97e18cba1e",
+      "transport_sha256": "23afbcd3760b995e52457b288b12fbf5a99f538f4eb6bec0075e55e7076addc6",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    },
+    {
+      "id": "ai:0a815cffe80e498847f8f711bda2537dcd3bd5a2010864981a8e4c4af713ce06",
+      "category": "welding",
+      "origin_type": "ai_generated",
+      "original_sha256": "0a815cffe80e498847f8f711bda2537dcd3bd5a2010864981a8e4c4af713ce06",
+      "transport_sha256": "7bd934c30f549ca66e2230e335a0c83209d06b3039f2283eb101586dd17c452c",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent product example, not actual INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-24/09/01.jpg",
+      "sha256": "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c"
+    },
+    {
+      "path": "assets/daily/2026-12-24/09/02.jpg",
+      "sha256": "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b"
+    },
+    {
+      "path": "assets/daily/2026-12-24/09/03.jpg",
+      "sha256": "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "commercial_copy": "¿Quieres aprovechar mejor tu terraza o proteger un acceso? Las estructuras metálicas a medida permiten plantear pérgolas, cubiertas y marquesinas adaptadas al lugar. En INFINEX trabajamos el hierro, la chapa y la soldadura para crear configuraciones personalizadas. Escríbenos y solicita presupuesto para tu proyecto.\n\n#INFINEX #Soldadura #EstructurasMetalicas #PergolasMetalicas",
+  "caption_review": {
+    "status": "APPROVED_COMMERCIAL_COPY",
+    "sha256": "153463fbd9ad7239319a6dc1ad55ab3bf83e8dffd347ff45db9c36061b8bf689",
+    "reason": "Copy específico para los tres ejemplos independientes, oferta de servicio a medida y CTA, sin atribuir instalaciones reales a la empresa."
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c",
+      "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b",
+      "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec"
+    ],
+    "topic": "soldadura",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspección real de tres imágenes fuente y tres composiciones finales: producto metálico protagonista, geometría, contexto y materiales coherentes, títulos diferenciados, datos y logotipo legibles.",
+    "slides": [
+      {
+        "sha256": "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Pérgola de acero antracita con vigas y lamas de techo, postes de sección cuadrada apoyados en placas sobre el pavimento, sombras coherentes."
+      },
+      {
+        "sha256": "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Cubierta exterior de cubierta de chapa acanalada con perfiles de acero, postes sujetos al suelo y conexión a fachada, escala y perspectiva plausibles."
+      },
+      {
+        "sha256": "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Marquesina con cuatro pilares metálicos, vigas horizontales y cubierta de chapa, postes anclados al pavimento, conjunto de proporciones naturales."
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c",
+      "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b",
+      "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec"
+    ],
+    "reason": "Inspección final: sin pie de procedencia incrustado, logo y CTA legibles; declaración nativa de IA en Instagram."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c",
+      "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b",
+      "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec"
+    ],
+    "items": [
+      {
+        "sha256": "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Pérgola de acero antracita con vigas y lamas de techo, postes de sección cuadrada apoyados en placas sobre el pavimento, sombras coherentes."
+      },
+      {
+        "sha256": "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Cubierta exterior de cubierta de chapa acanalada con perfiles de acero, postes sujetos al suelo y conexión a fachada, escala y perspectiva plausibles."
+      },
+      {
+        "sha256": "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Marquesina con cuatro pilares metálicos, vigas horizontales y cubierta de chapa, postes anclados al pavimento, conjunto de proporciones naturales."
+      }
+    ]
+  },
+  "fallback_approved": true,
+  "fallback_from": "before_after"
+}

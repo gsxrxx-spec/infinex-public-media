@@ -5,7 +5,7 @@ import json,hashlib,sys
 from pathlib import Path
 from datetime import date,timedelta,datetime
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from infinex_weekly_plan import scheduled_posts,is_scheduled,due,review_due,CHANGE_DATE,WEEKLY_PLAN,approved_fallback
+from infinex_weekly_plan import scheduled_posts,is_scheduled,due,review_due,CHANGE_DATE,WEEKLY_PLAN,approved_fallback,CAROUSEL_ONLY_FROM
 from zoneinfo import ZoneInfo
 
 base=Path(__file__).resolve().parents[1]
@@ -32,7 +32,17 @@ for day,_ in week:
         assert not is_scheduled(day,"09",expected[day.weekday()])
         assert fallback["visual_review"]["sha256"]==[x["sha256"] for x in fallback["images"]]
     else:assert scheduled_posts(day)==WEEKLY_PLAN[day.weekday()]
-print("INFINEX_7_DAILY_0930_0945_BASE_PLAN_AND_APPROVED_FALLBACK_OK")
+# Prospective permanent daily carousel calendar: no reel or before/after worker can publish.
+for i in range(60):
+    day=CAROUSEL_ONLY_FROM+timedelta(days=i)
+    assert scheduled_posts(day)==(("09","informative"),)
+    assert is_scheduled(day,"09","carousel")
+    assert not is_scheduled(day,"09","reel") and not is_scheduled(day,"09","before_after")
+    assert not is_scheduled(day,"17","carousel")
+    assert not due(day,"09","carousel",datetime.combine(day,datetime.min.time(),tzinfo=madrid).replace(hour=9,minute=29))
+    assert due(day,"09","carousel",datetime.combine(day,datetime.min.time(),tzinfo=madrid).replace(hour=9,minute=30))
+    assert review_due(day,"09","carousel",datetime.combine(day,datetime.min.time(),tzinfo=madrid).replace(hour=9,minute=45))
+print("INFINEX_DAILY_CAROUSEL_PERMANENT_PLAN_AND_HISTORICAL_FALLBACK_OK")
 
 used=json.loads((base/"assets/before_after/USED_SCENES.json").read_text(encoding="utf-8"))
 assert used["schema"]==1 and isinstance(used["used_sources"],list)
