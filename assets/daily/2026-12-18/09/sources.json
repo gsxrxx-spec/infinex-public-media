@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-18",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "cerramientos",
+  "type": "CAROUSEL_ALBUM",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "PRIVACIDAD PARA TU EXTERIOR",
+    "DELIMITA SIN CERRAR LA VISTA",
+    "UN CERRAMIENTO A TU GUSTO"
+  ],
+  "sources": [
+    {
+      "id": "ai:c6c992a1adfb484c8ff141603ba990fb2e657013d80ea9f4c7f19699cfb69fc2",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "c6c992a1adfb484c8ff141603ba990fb2e657013d80ea9f4c7f19699cfb69fc2",
+      "transport_sha256": "39d82b875703a10668092edd9b7668e3bff376eb3b03d88e5121a00947123e1b",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent design, not actual INFINEX work"
+    },
+    {
+      "id": "ai:e07b18f97cd672b3d40f2136f6c089a6c53125138d1c9e300a4c99785a436ced",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "e07b18f97cd672b3d40f2136f6c089a6c53125138d1c9e300a4c99785a436ced",
+      "transport_sha256": "7449a0b4edc727d092899c4420b35db7d580d23e6aa000c5969cda50f9948e7e",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent design, not actual INFINEX work"
+    },
+    {
+      "id": "ai:4f180ce1a7677afeb54dbf60bac48f5fcc505dc188c6f4abce611d8367553709",
+      "category": "gates",
+      "origin_type": "ai_generated",
+      "original_sha256": "4f180ce1a7677afeb54dbf60bac48f5fcc505dc188c6f4abce611d8367553709",
+      "transport_sha256": "811ee7c68de3960a48ae19d6fc7d1c52e5ad9c3a2d6623e9ddcf5d49cbcf04e5",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent design, not actual INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-18/09/01.jpg",
+      "sha256": "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584"
+    },
+    {
+      "path": "assets/daily/2026-12-18/09/02.jpg",
+      "sha256": "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9"
+    },
+    {
+      "path": "assets/daily/2026-12-18/09/03.jpg",
+      "sha256": "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584",
+      "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9",
+      "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c"
+    ],
+    "topic": "cerramientos",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspeccion visual independiente de las tres escenas originales y las tres composiciones finales: productos metalicos completos, detalles y encuadres coherentes, textos y logotipo legibles.",
+    "slides": [
+      {
+        "sha256": "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Marco y lamas horizontales de acero antracita, postes con placas de anclaje en muro continuo, iluminación y vegetación naturales."
+      },
+      {
+        "sha256": "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Barrotes verticales de sección uniforme, marco y postes correctamente apoyados sobre muro continuo, sombras naturales sobre pavimento."
+      },
+      {
+        "sha256": "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Paneles metálicos perforados en bastidores con postes atornillados al murete, perspectiva y escala congruentes con las viviendas."
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584",
+      "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9",
+      "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c"
+    ],
+    "reason": "Comprobacion visual de las tres composiciones finales: sin pie de imagen ni aviso de procedencia visible; etiqueta IA nativa en Instagram."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584",
+      "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9",
+      "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c"
+    ],
+    "items": [
+      {
+        "sha256": "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Marco y lamas horizontales de acero antracita, postes con placas de anclaje en muro continuo, iluminación y vegetación naturales."
+      },
+      {
+        "sha256": "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Barrotes verticales de sección uniforme, marco y postes correctamente apoyados sobre muro continuo, sombras naturales sobre pavimento."
+      },
+      {
+        "sha256": "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Paneles metálicos perforados en bastidores con postes atornillados al murete, perspectiva y escala congruentes con las viviendas."
+      }
+    ]
+  }
+}
