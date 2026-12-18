@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-19",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "escaleras",
+  "type": "CAROUSEL_ALBUM",
+  "license": "ORIGINAL_AI_ILLUSTRATIVE",
+  "not_actual_infinex_works": true,
+  "ai_generated": true,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "ESCALERAS PARA TU EXTERIOR",
+    "DISEÑOS PARA HUECOS DIFÍCILES",
+    "SOLUCIONES EN ESPIRAL"
+  ],
+  "sources": [
+    {
+      "id": "ai:5455c6aa0996a5c98e17890fbaf3bc4d970afef409fc4ad6dc1fdb0242948fdd",
+      "category": "structures",
+      "origin_type": "ai_generated",
+      "original_sha256": "5455c6aa0996a5c98e17890fbaf3bc4d970afef409fc4ad6dc1fdb0242948fdd",
+      "transport_sha256": "bbf1e4e77588bb860afe53eea39a47f241702602330349dffe3cda030db4edf7",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent design, not actual INFINEX work"
+    },
+    {
+      "id": "ai:57cb868bd757bf0bacd8029cee8b2815a531cbd8421e77a263d35998049bacfa",
+      "category": "structures",
+      "origin_type": "ai_generated",
+      "original_sha256": "57cb868bd757bf0bacd8029cee8b2815a531cbd8421e77a263d35998049bacfa",
+      "transport_sha256": "657d09f9a63df7970a45eccf56a120f27033e8f6640e9a14092981befc5af1e6",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent design, not actual INFINEX work"
+    },
+    {
+      "id": "ai:ecc5b84d734c2ab546279f15ba220738c474ac10fc8bec1d62bd4676789e4bf9",
+      "category": "structures",
+      "origin_type": "ai_generated",
+      "original_sha256": "ecc5b84d734c2ab546279f15ba220738c474ac10fc8bec1d62bd4676789e4bf9",
+      "transport_sha256": "b74dd89ffb3503e5974af656670198d5a78a5aa69c98754ac6b502151b10e394",
+      "origin": "Original ChatGPT generated image 2026-12-18; illustrative independent design, not actual INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-19/09/01.jpg",
+      "sha256": "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e"
+    },
+    {
+      "path": "assets/daily/2026-12-19/09/02.jpg",
+      "sha256": "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5"
+    },
+    {
+      "path": "assets/daily/2026-12-19/09/03.jpg",
+      "sha256": "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e",
+      "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5",
+      "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5"
+    ],
+    "topic": "escaleras",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Inspeccion visual independiente de las tres escenas originales y las tres composiciones finales: productos metalicos completos, detalles y encuadres coherentes, textos y logotipo legibles.",
+    "slides": [
+      {
+        "sha256": "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Escalera exterior de tramo recto con peldaños de chapa metálica antideslizante, zancas y barandillas de acero, apoyos anclados al suelo y llegada a balcón.",
+        "metal_structure_and_treads": true
+      },
+      {
+        "sha256": "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Dos tramos de escalera metálica con descanso y perfiles apoyados en pilares, peldaños de metal y barandillas coherentes; sombras naturales del árbol.",
+        "metal_structure_and_treads": true
+      },
+      {
+        "sha256": "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Escalera de caracol metálica con eje central apoyado en placa, peldaños perforados de acero, pasamanos helicoidal continuo y acceso al nivel superior.",
+        "metal_structure_and_treads": true
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e",
+      "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5",
+      "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5"
+    ],
+    "reason": "Comprobacion visual de las tres composiciones finales: sin pie de imagen ni aviso de procedencia visible; etiqueta IA nativa en Instagram."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e",
+      "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5",
+      "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5"
+    ],
+    "items": [
+      {
+        "sha256": "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Escalera exterior de tramo recto con peldaños de chapa metálica antideslizante, zancas y barandillas de acero, apoyos anclados al suelo y llegada a balcón."
+      },
+      {
+        "sha256": "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Dos tramos de escalera metálica con descanso y perfiles apoyados en pilares, peldaños de metal y barandillas coherentes; sombras naturales del árbol."
+      },
+      {
+        "sha256": "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Escalera de caracol metálica con eje central apoyado en placa, peldaños perforados de acero, pasamanos helicoidal continuo y acceso al nivel superior."
+      }
+    ]
+  },
+  "fallback_approved": true,
+  "fallback_from": "reel"
+}
