@@ -323,6 +323,30 @@
         "ESTRUCTURAS A TU MEDIDA"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-18_09",
+      "source_ids": [
+        "ai:c6c992a1adfb484c8ff141603ba990fb2e657013d80ea9f4c7f19699cfb69fc2",
+        "ai:e07b18f97cd672b3d40f2136f6c089a6c53125138d1c9e300a4c99785a436ced",
+        "ai:4f180ce1a7677afeb54dbf60bac48f5fcc505dc188c6f4abce611d8367553709"
+      ],
+      "image_sha256": [
+        "f64457e188e4d0beaf71354734277935668f0329f4d9f45f322215866de80584",
+        "462483bf1146a74549829c7565761729d6ba17ad2f64ac0b47910c654a7127a9",
+        "fa85459a74089015d0a78c77c4ada5a23a06c9707027ec2f446305b5186cd58c"
+      ],
+      "hero_dhash": [
+        "3061602001780003",
+        "31392b2321e33f17",
+        "af2f2fafaf6ea004"
+      ],
+      "titles": [
+        "PRIVACIDAD PARA TU EXTERIOR",
+        "DELIMITA SIN CERRAR LA VISTA",
+        "UN CERRAMIENTO A TU GUSTO"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
