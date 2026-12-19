@@ -347,6 +347,30 @@
         "UN CERRAMIENTO A TU GUSTO"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-19_09",
+      "source_ids": [
+        "ai:5455c6aa0996a5c98e17890fbaf3bc4d970afef409fc4ad6dc1fdb0242948fdd",
+        "ai:57cb868bd757bf0bacd8029cee8b2815a531cbd8421e77a263d35998049bacfa",
+        "ai:ecc5b84d734c2ab546279f15ba220738c474ac10fc8bec1d62bd4676789e4bf9"
+      ],
+      "image_sha256": [
+        "7a1192bd63096f42adb27b3f896ed9434c50799af5188ef0f82be662e290079e",
+        "8784721f6ba63b8168944544c9fdcf4be54bbad7d03705314e6c16f4e94e9fe5",
+        "f82067bcf7a7f7822db2d613658214eae835d32ab8642160c0daf9dd935ab0f5"
+      ],
+      "hero_dhash": [
+        "63cdd5adad0d4d5d",
+        "6767c7474d25b594",
+        "cfcfcfcbcbd1ebdb"
+      ],
+      "titles": [
+        "ESCALERAS PARA TU EXTERIOR",
+        "DISEÑOS PARA HUECOS DIFÍCILES",
+        "SOLUCIONES EN ESPIRAL"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
