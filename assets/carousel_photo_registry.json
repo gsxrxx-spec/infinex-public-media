@@ -371,6 +371,30 @@
         "SOLUCIONES EN ESPIRAL"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-20_09",
+      "source_ids": [
+        "ai:fee42b0bc1e0552ee7a0284b5ee052ea0eb27811bcbdf74570254261832f62bb",
+        "ai:79020a37f96a427d6b03dc9ec07acf3d998b32a9809c94f05dac812b8850bcd5",
+        "ai:5356998b6208ad0f8d2d17c44f2f63037e946c662033235dafe49225f415a8d9"
+      ],
+      "image_sha256": [
+        "37b48eea2546b30033b9f76ecc6a5537873bfbad4e22baa2355ff33038b6b20a",
+        "b50f107ab17d32ab5f9625fb44a6c6776e332570bac1bcc1e15e20d0764965cd",
+        "4aa3e05c3d643100b1df1fc40b9aa8c772ce9a7939354951b563194f258f85d7"
+      ],
+      "hero_dhash": [
+        "010101418141c101",
+        "e567676767435757",
+        "0005454101454141"
+      ],
+      "titles": [
+        "DA CARÁCTER A TU GARAJE",
+        "APERTURAS QUE APROVECHAN ESPACIO",
+        "UN PORTÓN A TUS MEDIDAS"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
