@@ -3,7 +3,7 @@
   "slot": "09",
   "target": "infinex_2025",
   "account_id": "17841435427297631",
-  "status": "CLAIMED_NO_RETRY",
+  "status": "PUBLISHING_RESULT_UNCERTAIN_NO_RETRY",
   "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\n¿Y si tu entrada tuviera el diseño que siempre has imaginado? 🚪🔶\n\nUna puerta puede dar personalidad a toda una fachada. En INFINEX trabajamos puertas metálicas a medida: de chapa, reforzadas, de aluminio y diseños personalizados según el espacio y el estilo que buscas.\n\n¿Te imaginas estrenando puerta? Escríbenos y pide presupuesto sin compromiso.\n\n#INFINEX #PuertasMetalicas #PuertasAMedida #Metalisteria\n\n📅 20/12/2026 · 09:30",
   "images": [
     {
@@ -20,9 +20,13 @@
     }
   ],
   "media_id": null,
-  "children": [],
-  "creation_id": null,
-  "publish_attempt_started": false,
+  "children": [
+    "18119148314180910",
+    "18119148341180910",
+    "18119148359180910"
+  ],
+  "creation_id": "18119148383180910",
+  "publish_attempt_started": true,
   "attempt_count": 1,
   "source": "Original AI illustrative images, not INFINEX jobs"
 }
