@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nLa precisión se nota en cada unión. En INFINEX trabajamos la soldadura de componentes metálicos para fabricar, reforzar o adaptar estructuras de hierro a medida. Estos tres ejemplos muestran tareas independientes de taller: preparación de un bastidor, revisión de un conjunto y control de escuadra. Cuéntanos tu proyecto y pide presupuesto sin compromiso.\n\n#INFINEX #Soldadura #Hierro #FabricacionMetalica\n\n📅 21/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-21/09/01.jpg",
+      "sha256": "7f9b144c9a411476756fd54e6897a9781b6935a1b91da1cd4ef356782228ee8f"
+    },
+    {
+      "path": "assets/daily/2026-12-21/09/02.jpg",
+      "sha256": "80fb2d87df642833a9b6b14929ecaeca86539b805933cac548547d0be446d8a2"
+    },
+    {
+      "path": "assets/daily/2026-12-21/09/03.jpg",
+      "sha256": "aa4633eb5168749cc190cfef76b38090ae7826b9fc125e66f76ee7ac1079fdbd"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Original AI illustrative images, not INFINEX jobs"
+}
