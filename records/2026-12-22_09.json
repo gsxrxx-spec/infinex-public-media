@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nUn cerramiento exterior va más allá de delimitar: puede acompañar el estilo de la vivienda y organizar sus accesos. Desde hierro con detalles ornamentales hasta chapa calada y lamas verticales, en INFINEX diseñamos vallas y accesos integrados según el espacio. Cuéntanos qué estilo buscas y solicita presupuesto a medida.\n\n#INFINEX #CerramientosMetalicos #VallasMetalicas #Hierro\n\n📅 22/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-22/09/01.jpg",
+      "sha256": "a15b6eae1217ab229dad3c7316e1249808bfcc47dd6e8f02c9f75a52eb0849cc"
+    },
+    {
+      "path": "assets/daily/2026-12-22/09/02.jpg",
+      "sha256": "29050dfd53b084e1b37aba804a4caf6c49ad6ae12ea3a249fba324a83f117e0e"
+    },
+    {
+      "path": "assets/daily/2026-12-22/09/03.jpg",
+      "sha256": "8bf366dc12d719090946bef47d29869a2a57ea1a0a44e823930c0f4056da09be"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Original AI illustrative images, not INFINEX jobs"
+}

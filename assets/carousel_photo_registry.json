@@ -419,6 +419,30 @@
         "LA ESCUADRA MARCA LA DIFERENCIA"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-22_09",
+      "source_ids": [
+        "ai:4509cbec03a062b9b2314d2ca0fc0858f446a6a7b5e18fdb54d6aa162c3af9f8",
+        "ai:ab15826387a66fb7e5bab4edae163623beab981412054795d126a3e05af22371",
+        "ai:e2a603467cf5a9d7543f0dac9cca60bacf160d93f07e0f4a743b1b669271da37"
+      ],
+      "image_sha256": [
+        "a15b6eae1217ab229dad3c7316e1249808bfcc47dd6e8f02c9f75a52eb0849cc",
+        "29050dfd53b084e1b37aba804a4caf6c49ad6ae12ea3a249fba324a83f117e0e",
+        "8bf366dc12d719090946bef47d29869a2a57ea1a0a44e823930c0f4056da09be"
+      ],
+      "hero_dhash": [
+        "6464666e61014523",
+        "cbd3d3d3d1d1d1d1",
+        "65e5e56d6c6d6dfd"
+      ],
+      "titles": [
+        "TRADICIÓN CON HIERRO",
+        "ACCESOS INTEGRADOS CON ESTILO",
+        "UN PERÍMETRO EN ARMONÍA"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
