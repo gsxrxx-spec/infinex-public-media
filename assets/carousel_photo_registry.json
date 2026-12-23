@@ -443,6 +443,30 @@
         "UN PERÍMETRO EN ARMONÍA"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-23_09",
+      "source_ids": [
+        "ai:b3065a066c8e4f3d18e8c8faae5ba7014e281ffb76d841e4cfe6fb31b6791b07",
+        "ai:b7987b9999d3b97484cd227bf6d75972fb877a034b2ff4304a4aca288135ebcc",
+        "ai:897129a6884b13a41f9d230d527410ff063c5f217e5dfc63b2b5531e0d166c1a"
+      ],
+      "image_sha256": [
+        "0a6ef7caaf391ecfdebebe818da38d67046c24e155895d725bafdfd7a723cba9",
+        "4f72c33680384347b3707d9803e0d1663f330f2549f5188913570d6896a22817",
+        "47bf511326b778e70eb684f21636469999b3da2ed77b7ed84edd05c702e49410"
+      ],
+      "hero_dhash": [
+        "35656569c1c18181",
+        "8c84c56b776f67c7",
+        "85e1703434343434"
+      ],
+      "titles": [
+        "ACCESOS DE INTERIOR CON CARÁCTER",
+        "RESUELVE DESNIVELES EXTERIORES",
+        "APROVECHA EL CAMBIO DE DIRECCIÓN"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }

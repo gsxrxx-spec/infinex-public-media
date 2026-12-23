@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nCada espacio pide un recorrido diferente. Las escaleras metálicas permiten adaptar el acceso al hueco disponible: rectas, con descansillo o con cambios de dirección. En INFINEX trabajamos estructuras, peldaños y barandillas metálicas a medida. Dinos cómo es tu espacio y pide presupuesto sin compromiso.\n\n#INFINEX #EscalerasMetalicas #EscalerasAMedida #Hierro\n\n📅 23/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-23/09/01.jpg",
+      "sha256": "0a6ef7caaf391ecfdebebe818da38d67046c24e155895d725bafdfd7a723cba9"
+    },
+    {
+      "path": "assets/daily/2026-12-23/09/02.jpg",
+      "sha256": "4f72c33680384347b3707d9803e0d1663f330f2549f5188913570d6896a22817"
+    },
+    {
+      "path": "assets/daily/2026-12-23/09/03.jpg",
+      "sha256": "47bf511326b778e70eb684f21636469999b3da2ed77b7ed84edd05c702e49410"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Original AI illustrative images, not INFINEX jobs"
+}
