@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-28",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "escaleras",
+  "type": "CAROUSEL_ALBUM",
+  "license": "https://www.pexels.com/license/",
+  "not_actual_infinex_works": true,
+  "ai_generated": false,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "ESCALONES DE PERFIL LIGERO",
+    "RECORRIDO EXTERIOR CONTINUO",
+    "CHAPA PERFORADA EN CADA PASO"
+  ],
+  "sources": [
+    {
+      "id": 38711020,
+      "category": "structures",
+      "page": "https://www.pexels.com/photo/modern-industrial-metal-staircase-on-concrete-wall-38711020/",
+      "origin_type": "stock",
+      "original_sha256": "73aceff88018689ed135fee3a856f8f578e5310e2ded212a845b413f2df83317",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    },
+    {
+      "id": 35544260,
+      "category": "structures",
+      "page": "https://www.pexels.com/photo/industrial-metal-staircase-on-blue-wall-35544260/",
+      "origin_type": "stock",
+      "original_sha256": "b3b4ead62a0fb52c30600d5f50a5ddbf972c6ea0be022a41d40b021270d8e6b9",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    },
+    {
+      "id": 36250144,
+      "category": "structures",
+      "page": "https://www.pexels.com/photo/modern-industrial-staircase-in-amsterdam-building-36250144/",
+      "origin_type": "stock",
+      "original_sha256": "4e7a1ecf1393aa86bd606d2ee1e042c305a4edf278095abd531c5cf419e4d704",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work",
+      "composition_crop_normalized": [
+        0,
+        0.36,
+        1,
+        1
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-28/09/01.jpg",
+      "sha256": "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604"
+    },
+    {
+      "path": "assets/daily/2026-12-28/09/02.jpg",
+      "sha256": "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a"
+    },
+    {
+      "path": "assets/daily/2026-12-28/09/03.jpg",
+      "sha256": "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "commercial_copy": "Para diseñar escaleras a medida conviene valorar el espacio, el recorrido y el tipo de uso. Desde una estructura compacta de peldaños perforados hasta un tramo exterior ligero, el metal ofrece distintas posibilidades. Cuéntanos qué necesitas y pide presupuesto a INFINEX.\n\n#INFINEX #EscalerasAMedida #EscalerasDeAcero #Metalisteria",
+  "caption_review": {
+    "status": "APPROVED_COMMERCIAL_COPY",
+    "sha256": "0b8ebbcb2ebfaa93b3722378022bf9a64bfa29321a03cfeca10f69ee4fa44366",
+    "reason": "Copy specific to three illustrative examples, verified single service, accurate claims, CTA and no claim of actual INFINEX work."
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604",
+      "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a",
+      "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1"
+    ],
+    "topic": "escaleras",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Actual photo contact sheets and final three slide contact sheet visually inspected; product is visible, shop brand retained, text and CTA legible, no unrelated products; selected photographic crops reviewed again.",
+    "slides": [
+      {
+        "sha256": "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Escalera de perfiles metálicos claros y peldaños plegados visibles, barandilla vertical y soporte junto a pared lisa de hormigón.",
+        "metal_structure_and_treads": true
+      },
+      {
+        "sha256": "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Escalera exterior metálica junto a fachada azul, con tramos, descansillo intermedio, estructura inferior y barandilla continua.",
+        "metal_structure_and_treads": true
+      },
+      {
+        "sha256": "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Tramo interior con peldaños metálicos perforados, estructura de metal y pasamanos fijado a paredes limpias; perspectiva descendente y luz ambiental.",
+        "metal_structure_and_treads": true
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604",
+      "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a",
+      "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1"
+    ],
+    "reason": "All three final slides visually inspected: original logo, distinct heading, subtitle, two useful details and CTA; no image provenance footer. Stock disclosure is in caption."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604",
+      "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a",
+      "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1"
+    ],
+    "items": [
+      {
+        "sha256": "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Escalera de perfiles metálicos claros y peldaños plegados visibles, barandilla vertical y soporte junto a pared lisa de hormigón."
+      },
+      {
+        "sha256": "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Escalera exterior metálica junto a fachada azul, con tramos, descansillo intermedio, estructura inferior y barandilla continua."
+      },
+      {
+        "sha256": "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Tramo interior con peldaños metálicos perforados, estructura de metal y pasamanos fijado a paredes limpias; perspectiva descendente y luz ambiental."
+      }
+    ]
+  }
+}

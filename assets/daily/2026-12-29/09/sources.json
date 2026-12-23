@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-29",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "cerramientos",
+  "type": "CAROUSEL_ALBUM",
+  "license": "https://www.pexels.com/license/",
+  "not_actual_infinex_works": true,
+  "ai_generated": false,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "UN PERÍMETRO DE LÍNEAS RECTAS",
+    "CURVAS QUE DAN CARÁCTER",
+    "RITMO DE HIERRO EN EL EXTERIOR"
+  ],
+  "sources": [
+    {
+      "id": 33903903,
+      "category": "gates",
+      "page": "https://www.pexels.com/photo/modern-industrial-fence-against-brick-wall-33903903/",
+      "origin_type": "stock",
+      "original_sha256": "5c4be9254b13a1794bf52bf39d680c78398953a132e5d56aa199f3b78c3aefba",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    },
+    {
+      "id": 7475558,
+      "category": "gates",
+      "page": "https://www.pexels.com/photo/black-metal-fence-near-green-plants-7475558/",
+      "origin_type": "stock",
+      "original_sha256": "2c6fe29c68adbc4d6d0d29a6bb2bd0c9ec63a6970df54881b64a6e2cc7142431",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    },
+    {
+      "id": 635405,
+      "category": "gates",
+      "page": "https://www.pexels.com/photo/black-metal-fence-635405/",
+      "origin_type": "stock",
+      "original_sha256": "6dc3754bf1033a4c4cdb017bc8fa7daba71e0d14b92fa4a5c6a427ae39fee453",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-29/09/01.jpg",
+      "sha256": "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa"
+    },
+    {
+      "path": "assets/daily/2026-12-29/09/02.jpg",
+      "sha256": "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f"
+    },
+    {
+      "path": "assets/daily/2026-12-29/09/03.jpg",
+      "sha256": "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "commercial_copy": "Los cerramientos metálicos ayudan a delimitar espacios sin renunciar al diseño. Una valla de barrotes rectos funciona visualmente de forma distinta a una con curvas ornamentales; también importa su adaptación al terreno. En INFINEX estudiamos tus medidas y necesidades. Pide presupuesto sin compromiso.\n\n#INFINEX #CerramientosMetalicos #VallasDeHierro #Metalisteria",
+  "caption_review": {
+    "status": "APPROVED_COMMERCIAL_COPY",
+    "sha256": "b66505285202c8a519af20783d1d2999aa8c7ddd466d581d1117c0b6b7fca42e",
+    "reason": "Copy specific to three illustrative examples, verified single service, accurate claims, CTA and no claim of actual INFINEX work."
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa",
+      "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f",
+      "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e"
+    ],
+    "topic": "cerramientos",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Actual photo contact sheets and final three slide contact sheet visually inspected; product is visible, shop brand retained, text and CTA legible, no unrelated products; updated layouts reviewed again.",
+    "slides": [
+      {
+        "sha256": "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Valla negra recta frente a ladrillo y chapa corrugada, barrotes alineados y travesaños definidos, luz natural, acabado uniforme."
+      },
+      {
+        "sha256": "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Valla negra ornamental con arcos repetidos y barrotes sobre una base baja, vegetación cuidada y perspectiva real de calle."
+      },
+      {
+        "sha256": "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Valla metálica de jardín larga con sucesión de barrotes y curvas, sendero y vegetación al fondo, reflejos de sol naturales."
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa",
+      "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f",
+      "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e"
+    ],
+    "reason": "All three final slides visually inspected: original logo, distinct heading, subtitle, two useful details and CTA; no image provenance footer. Stock disclosure is in caption."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa",
+      "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f",
+      "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e"
+    ],
+    "items": [
+      {
+        "sha256": "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Valla negra recta frente a ladrillo y chapa corrugada, barrotes alineados y travesaños definidos, luz natural, acabado uniforme."
+      },
+      {
+        "sha256": "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Valla negra ornamental con arcos repetidos y barrotes sobre una base baja, vegetación cuidada y perspectiva real de calle."
+      },
+      {
+        "sha256": "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Valla metálica de jardín larga con sucesión de barrotes y curvas, sendero y vegetación al fondo, reflejos de sol naturales."
+      }
+    ]
+  }
+}

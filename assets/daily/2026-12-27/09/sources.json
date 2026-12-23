@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-27",
+  "slot": "09",
+  "destination": "infinex_2025",
+  "topic": "puertas",
+  "type": "CAROUSEL_ALBUM",
+  "license": "https://www.pexels.com/license/",
+  "not_actual_infinex_works": true,
+  "ai_generated": false,
+  "approved_for_publish": true,
+  "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+  "titles": [
+    "UN ACCESO CON PERSONALIDAD",
+    "GEOMETRÍA EN CADA HOJA",
+    "EL HIERRO EN EL JARDÍN"
+  ],
+  "sources": [
+    {
+      "id": 22300768,
+      "category": "gates",
+      "page": "https://www.pexels.com/photo/steel-wrought-in-mansion-22300768/",
+      "origin_type": "stock",
+      "original_sha256": "dc5a1dca4540c4ce6a0760777310f0299df236144cec8072e3d5287fdcb73933",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    },
+    {
+      "id": 14803826,
+      "category": "gates",
+      "page": "https://www.pexels.com/photo/a-black-metal-gate-14803826/",
+      "origin_type": "stock",
+      "original_sha256": "9742c45a522106a791fbd9e2eefc60cc56762140f1e07f5bd2fbdda56241518d",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work"
+    },
+    {
+      "id": 7578865,
+      "category": "gates",
+      "page": "https://www.pexels.com/photo/black-metal-gate-near-green-plants-7578865/",
+      "origin_type": "stock",
+      "original_sha256": "6f096861aa7849b58e4ddbbdb37f33c7c3b60b7c833ed15966b4fcd65c44c698",
+      "origin": "Pexels licensed stock photograph; illustrative independent example, not INFINEX work",
+      "composition_crop_normalized": [
+        0.22,
+        0.04,
+        0.7,
+        0.98
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/daily/2026-12-27/09/01.jpg",
+      "sha256": "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299"
+    },
+    {
+      "path": "assets/daily/2026-12-27/09/02.jpg",
+      "sha256": "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f"
+    },
+    {
+      "path": "assets/daily/2026-12-27/09/03.jpg",
+      "sha256": "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13"
+    }
+  ],
+  "narrative_type": "INFORMATIVO_INDEPENDIENTE",
+  "commercial_copy": "Las puertas metálicas pueden incorporar barrotes, curvas y motivos de hierro para combinar acceso y estética. La proporción de las hojas y el diseño del marco tienen que responder al hueco disponible. En INFINEX podemos estudiar tu entrada y preparar un presupuesto a medida.\n\n#INFINEX #PuertasMetalicas #HierroAMedida #Metalisteria",
+  "caption_review": {
+    "status": "APPROVED_COMMERCIAL_COPY",
+    "sha256": "192cac029195b3428410bde3b28caea499b1a3fb12422285350143649721f015",
+    "reason": "Copy specific to three illustrative examples, verified single service, accurate claims, CTA and no claim of actual INFINEX work."
+  },
+  "visual_review": {
+    "status": "APPROVED_BY_SYSTEM_VISUAL_REVIEW",
+    "policy_version": "INFINEX_PRODUCT_VISUAL_V2_20261127",
+    "sha256": [
+      "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299",
+      "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f",
+      "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13"
+    ],
+    "topic": "puertas",
+    "logo_sha256": "65e35a825681bad432082014a8b69402d30996be58b3ae97958deb3a40d33f31",
+    "reason": "Actual photo contact sheets and final three slide contact sheet visually inspected; product is visible, shop brand retained, text and CTA legible, no unrelated products; selected photographic crops reviewed again.",
+    "slides": [
+      {
+        "sha256": "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Cierre ornamental de hierro en vano arqueado, dos hojas simétricas y luz natural a través de los barrotes."
+      },
+      {
+        "sha256": "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Portón metálico negro de retícula rectangular en primer plano, remate arqueado al fondo, perfiles rectos y contraluz natural."
+      },
+      {
+        "sha256": "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13",
+        "decision": "APPROVED",
+        "metal_product_is_main_subject": true,
+        "matches_exact_service": true,
+        "finished_attractive_realistic": true,
+        "no_unrelated_or_deteriorated_scene": true,
+        "visible_product_reason": "Portón negro acabado con chapa inferior y remates curvos entre jardín cuidado y acceso pavimentado, con luz solar natural."
+      }
+    ]
+  },
+  "footer_review": {
+    "status": "APPROVED_NO_IMAGE_FOOTER",
+    "sha256": [
+      "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299",
+      "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f",
+      "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13"
+    ],
+    "reason": "All three final slides visually inspected: original logo, distinct heading, subtitle, two useful details and CTA; no image provenance footer. Stock disclosure is in caption."
+  },
+  "realism_review": {
+    "status": "APPROVED_NATURAL_PHOTOGRAPHIC_REALISM",
+    "sha256": [
+      "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299",
+      "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f",
+      "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13"
+    ],
+    "items": [
+      {
+        "sha256": "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Cierre ornamental de hierro en vano arqueado, dos hojas simétricas y luz natural a través de los barrotes."
+      },
+      {
+        "sha256": "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Portón metálico negro de retícula rectangular en primer plano, remate arqueado al fondo, perfiles rectos y contraluz natural."
+      },
+      {
+        "sha256": "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13",
+        "decision": "APPROVED",
+        "natural_light_and_color": true,
+        "realistic_materials_and_textures": true,
+        "plausible_geometry_and_scale": true,
+        "no_obvious_synthetic_artifacts": true,
+        "natural_real_world_context": true,
+        "reason": "Portón negro acabado con chapa inferior y remates curvos entre jardín cuidado y acceso pavimentado, con luz solar natural."
+      }
+    ]
+  }
+}
