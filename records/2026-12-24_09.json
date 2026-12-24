@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\n¿Quieres aprovechar mejor tu terraza o proteger un acceso? Las estructuras metálicas a medida permiten plantear pérgolas, cubiertas y marquesinas adaptadas al lugar. En INFINEX trabajamos el hierro, la chapa y la soldadura para crear configuraciones personalizadas. Escríbenos y solicita presupuesto para tu proyecto.\n\n#INFINEX #Soldadura #EstructurasMetalicas #PergolasMetalicas\n\n📅 24/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-24/09/01.jpg",
+      "sha256": "546cb8891ef3ebe2f7d10b451d538b79d9d2636b5092d02ce0909cd30a452a1c"
+    },
+    {
+      "path": "assets/daily/2026-12-24/09/02.jpg",
+      "sha256": "d6260b75e7e3717c5e381b0b0f9cbb251a5aff101bd3537fbb6954c68b260d5b"
+    },
+    {
+      "path": "assets/daily/2026-12-24/09/03.jpg",
+      "sha256": "39d65d4e38d86378566c7cbc6d0634ba096e9ec44c3bd9f2ec12a8818cfb47ec"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Original AI illustrative images, not INFINEX jobs"
+}
