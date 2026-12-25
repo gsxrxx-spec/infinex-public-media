@@ -491,6 +491,30 @@
         "MARQUESINAS QUE SE INTEGRAN"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-25_09",
+      "source_ids": [
+        "ai:5661df08df733c67a0affcb4a0b64f2c2e64a83d7e317f44c3c3b38ef9176b2c",
+        "ai:dab89b10513ecc0c4fe2d944e3132e8bc269d985eb612318a917eb1c5c143b13",
+        "ai:0d5d4625181795214c47a91b39c73a8a2f57ab0d1864a2f747e6324dcb14cadf"
+      ],
+      "image_sha256": [
+        "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f",
+        "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059",
+        "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348"
+      ],
+      "hero_dhash": [
+        "999999999999b9b9",
+        "01111d1d0c7cfd33",
+        "b5adad6969696969"
+      ],
+      "titles": [
+        "ENTRADAS CON ACABADO CUIDADO",
+        "PORTONES CORREDEROS A TU MANERA",
+        "HIERRO CON PERSONALIDAD"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }

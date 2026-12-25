@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nLa entrada de una vivienda tiene muchas posibilidades. Una puerta de chapa, un portón corredero o un diseño batiente pueden adaptarse al ancho del acceso y al estilo de la fachada. En INFINEX trabajamos puertas metálicas de hierro, chapa y aluminio a medida. Escríbenos y pide presupuesto sin compromiso.\n\n#INFINEX #PuertasMetalicas #PuertasAMedida #Metalisteria\n\n📅 25/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-25/09/01.jpg",
+      "sha256": "757f09833cc5f2a6ec8ea6567cb89a0c44d8ac07c986c9cdd98f36c473f2b32f"
+    },
+    {
+      "path": "assets/daily/2026-12-25/09/02.jpg",
+      "sha256": "dd831585c4a9412a791e55ad2283dd466c9f801e32cb4a74aaf852f4f9976059"
+    },
+    {
+      "path": "assets/daily/2026-12-25/09/03.jpg",
+      "sha256": "06100502d020e8374b42248bc2e4b433681cc0d281055216d128932f91a20348"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Original AI illustrative images, not INFINEX jobs"
+}
