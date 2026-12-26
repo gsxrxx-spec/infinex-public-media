@@ -515,6 +515,30 @@
         "HIERRO CON PERSONALIDAD"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-26_09",
+      "source_ids": [
+        "5484572",
+        "36604029",
+        "23379331"
+      ],
+      "image_sha256": [
+        "48f7e43990760ee3d418a23000eeffee9a0eec01ed8da564bbfff0972fe833c1",
+        "1231a5269eb065de5c2b4d9a1fb29bc30789d96da2918d715b19bfb229d68468",
+        "52b39e32990b01a3d889d5e5ec590505f64950c0455bc88567e860a929028278"
+      ],
+      "hero_dhash": [
+        "bb1b0b2b3b7b2b1b",
+        "fcfcf3e7cf9fb790",
+        "66666464343c1c1f"
+      ],
+      "titles": [
+        "TRAMOS QUE APROVECHAN LA ALTURA",
+        "LÍNEAS LIMPIAS Y ACERO",
+        "PELDAÑOS CON TEXTURA"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
