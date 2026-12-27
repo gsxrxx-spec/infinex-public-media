@@ -539,6 +539,30 @@
         "PELDAÑOS CON TEXTURA"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-27_09",
+      "source_ids": [
+        "22300768",
+        "14803826",
+        "7578865"
+      ],
+      "image_sha256": [
+        "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299",
+        "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f",
+        "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13"
+      ],
+      "hero_dhash": [
+        "8d9d8d89d11d2d2d",
+        "27b6272bab2bab6b",
+        "c1c98e8c86a6fafe"
+      ],
+      "titles": [
+        "UN ACCESO CON PERSONALIDAD",
+        "GEOMETRÍA EN CADA HOJA",
+        "EL HIERRO EN EL JARDÍN"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }

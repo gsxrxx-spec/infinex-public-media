@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "slot": "09",
+  "target": "infinex_2025",
+  "account_id": "17841435427297631",
+  "status": "CLAIMED_NO_RETRY",
+  "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nLas puertas metálicas pueden incorporar barrotes, curvas y motivos de hierro para combinar acceso y estética. La proporción de las hojas y el diseño del marco tienen que responder al hueco disponible. En INFINEX podemos estudiar tu entrada y preparar un presupuesto a medida.\n\n#INFINEX #PuertasMetalicas #HierroAMedida #Metalisteria\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX.\n\n📅 27/12/2026 · 09:30",
+  "images": [
+    {
+      "path": "assets/daily/2026-12-27/09/01.jpg",
+      "sha256": "1216c6042c822a60f683dc8fdaed84e384a9fa5cb5625394b34c6cee7ddaf299"
+    },
+    {
+      "path": "assets/daily/2026-12-27/09/02.jpg",
+      "sha256": "ca5671c8cfe01368848548f7fa6b0544a5a459ef449e5a748ad96cbf6d2ed80f"
+    },
+    {
+      "path": "assets/daily/2026-12-27/09/03.jpg",
+      "sha256": "6f4f43d411a55ed1c23f5912e3ff44ad215db156b4258144e1fe13e6dbb0af13"
+    }
+  ],
+  "media_id": null,
+  "children": [],
+  "creation_id": null,
+  "publish_attempt_started": false,
+  "attempt_count": 1,
+  "source": "Pexels; illustrative photos, not INFINEX jobs"
+}
