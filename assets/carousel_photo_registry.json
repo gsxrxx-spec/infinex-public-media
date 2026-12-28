@@ -563,6 +563,30 @@
         "EL HIERRO EN EL JARDÍN"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-28_09",
+      "source_ids": [
+        "38711020",
+        "35544260",
+        "36250144"
+      ],
+      "image_sha256": [
+        "dcb30ba107b48fffccfb0fe14d12acd977edd0889c35b8983eb8c20a85247604",
+        "5a45b88be0eb3946d54b29a3b5dcb591345d3e47bf4e77441d9f66bb7f90672a",
+        "6545248e5a5b21088dc32bc2b00c2504d9c87f5bd501214e0e43d9bfd6cd8ec1"
+      ],
+      "hero_dhash": [
+        "0d59533363c3838b",
+        "1c3872f7c7cf1f1f",
+        "7858f83839393948"
+      ],
+      "titles": [
+        "ESCALONES DE PERFIL LIGERO",
+        "RECORRIDO EXTERIOR CONTINUO",
+        "CHAPA PERFORADA EN CADA PASO"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
