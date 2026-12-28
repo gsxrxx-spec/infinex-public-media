@@ -3,7 +3,7 @@
   "slot": "09",
   "target": "infinex_2025",
   "account_id": "17841435427297631",
-  "status": "CLAIMED_NO_RETRY",
+  "status": "PUBLISHING_RESULT_UNCERTAIN_NO_RETRY",
   "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nPara diseñar escaleras a medida conviene valorar el espacio, el recorrido y el tipo de uso. Desde una estructura compacta de peldaños perforados hasta un tramo exterior ligero, el metal ofrece distintas posibilidades. Cuéntanos qué necesitas y pide presupuesto a INFINEX.\n\n#INFINEX #EscalerasAMedida #EscalerasDeAcero #Metalisteria\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX.\n\n📅 28/12/2026 · 09:30",
   "images": [
     {
@@ -20,9 +20,13 @@
     }
   ],
   "media_id": null,
-  "children": [],
-  "creation_id": null,
-  "publish_attempt_started": false,
+  "children": [
+    "18120515642180910",
+    "18120515669180910",
+    "18120515690180910"
+  ],
+  "creation_id": "18120515711180910",
+  "publish_attempt_started": true,
   "attempt_count": 1,
   "source": "Pexels; illustrative photos, not INFINEX jobs"
 }
