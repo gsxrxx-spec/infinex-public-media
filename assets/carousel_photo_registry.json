@@ -587,6 +587,30 @@
         "CHAPA PERFORADA EN CADA PASO"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-29_09",
+      "source_ids": [
+        "33903903",
+        "7475558",
+        "635405"
+      ],
+      "image_sha256": [
+        "7e92827bc40c397985bbd51019412dcf078242bc95f024e9105b317639b2d1aa",
+        "21d01aacdae284e9c6774a87573158bc362a4019f4b19df06d50da6ce55d396f",
+        "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e"
+      ],
+      "hero_dhash": [
+        "0880a4a4b4a4a4a4",
+        "9393f373939b8fa7",
+        "99873978b0e0e0e4"
+      ],
+      "titles": [
+        "UN PERÍMETRO DE LÍNEAS RECTAS",
+        "CURVAS QUE DAN CARÁCTER",
+        "RITMO DE HIERRO EN EL EXTERIOR"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
