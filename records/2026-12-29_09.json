@@ -3,7 +3,7 @@
   "slot": "09",
   "target": "infinex_2025",
   "account_id": "17841435427297631",
-  "status": "PUBLISHING_RESULT_UNCERTAIN_NO_RETRY",
+  "status": "PUBLISHED_VERIFIED",
   "caption": "INFINEX | Ideas en hierro. Soluciones reales. 🟠\n\nLos cerramientos metálicos ayudan a delimitar espacios sin renunciar al diseño. Una valla de barrotes rectos funciona visualmente de forma distinta a una con curvas ornamentales; también importa su adaptación al terreno. En INFINEX estudiamos tus medidas y necesidades. Pide presupuesto sin compromiso.\n\n#INFINEX #CerramientosMetalicos #VallasDeHierro #Metalisteria\n\n📷 Fotografías ilustrativas de archivo (Pexels). No son obras ejecutadas por INFINEX.\n\n📅 29/12/2026 · 09:30",
   "images": [
     {
@@ -19,7 +19,7 @@
       "sha256": "96b5778a4cea6e8ba2111fbfe5735ee2cbe4f68e4fa52ee8aedd5af49dcd0e0e"
     }
   ],
-  "media_id": null,
+  "media_id": "18014991272779710",
   "children": [
     "18120682529180910",
     "18120682562180910",
@@ -28,5 +28,7 @@
   "creation_id": "18120682604180910",
   "publish_attempt_started": true,
   "attempt_count": 1,
-  "source": "Pexels; illustrative photos, not INFINEX jobs"
+  "source": "Pexels; illustrative photos, not INFINEX jobs",
+  "permalink": "https://www.instagram.com/p/Dhhp3mzjTDt/",
+  "timestamp": "2026-12-29T08:31:36+0000"
 }
