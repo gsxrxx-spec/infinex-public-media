@@ -611,6 +611,30 @@
         "RITMO DE HIERRO EN EL EXTERIOR"
       ],
       "status": "RESERVED_NO_REUSE"
+    },
+    {
+      "key": "2026-12-30_09",
+      "source_ids": [
+        "13278911",
+        "2457833",
+        "14355575"
+      ],
+      "image_sha256": [
+        "61cdec9287938aea8b9cf81896531b3e7e84d693c2f73be251c2a91bfae70b9e",
+        "c8a500c35d64e106de8dd9aeaa9f378da3600ccd5d7d043b8dd66ef2dd514e3c",
+        "83795c3bb9822453246cd2fdbd372603e2d4cef4b54beeba605bcc5c48ea3f9a"
+      ],
+      "hero_dhash": [
+        "1993e1a50d1d1d3f",
+        "a5a7276b6b692929",
+        "e5e5e5e765656767"
+      ],
+      "titles": [
+        "HIERRO ORNAMENTAL A MEDIDA",
+        "EL DETALLE CAMBIA EL CONJUNTO",
+        "ENTRADAS CON FORMA PROPIA"
+      ],
+      "status": "RESERVED_NO_REUSE"
     }
   ]
 }
